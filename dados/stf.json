@@ -1,0 +1,65 @@
+[
+ {
+  "id": "ADPF 779",
+  "tema": "Legítima defesa da honra",
+  "artigos": [
+   "23",
+   "25"
+  ],
+  "resultado": "Inconstitucional",
+  "resumo": "A tese da legítima defesa da honra é inconstitucional e não pode ser usada em casos de feminicídio ou de agressão contra mulheres, nem na investigação nem no júri.",
+  "url": "https://noticias.stf.jus.br/postsnoticias/stf-proibe-uso-da-tese-de-legitima-defesa-da-honra-em-crimes-de-feminicidio/"
+ },
+ {
+  "id": "RE 979.962 (Tema 1003)",
+  "tema": "Pena por medicamento sem registro",
+  "artigos": [
+   "273"
+  ],
+  "resultado": "Pena inconstitucional",
+  "resumo": "A pena de 10 a 15 anos do art. 273 é desproporcional para as condutas com medicamento sem registro sanitário (§ 1º-B, I). Nessa hipótese, volta a valer a pena original: reclusão de 1 a 3 anos, e multa.",
+  "url": "https://www.conjur.com.br/2023-jun-23/stf-estende-tese-pena-importacao-medicamento-registro//?print=1"
+ },
+ {
+  "id": "ADPF 54",
+  "tema": "Gestação de feto anencéfalo",
+  "artigos": [
+   "124",
+   "126",
+   "128"
+  ],
+  "resultado": "Interpretação inconstitucional",
+  "resumo": "É inconstitucional interpretar os arts. 124, 126 e 128 de modo a tratar como crime a interrupção da gravidez de feto anencéfalo.",
+  "url": "https://edisciplinas.usp.br/mod/resource/view.php?id=2866785"
+ },
+ {
+  "id": "ADPF 496",
+  "tema": "Desacato",
+  "artigos": [
+   "331"
+  ],
+  "resultado": "Constitucional",
+  "resumo": "O crime de desacato, do art. 331, foi recepcionado pela Constituição de 1988.",
+  "url": "https://noticias.stf.jus.br/?p=50772"
+ },
+ {
+  "id": "ADPF 187",
+  "tema": "Apologia de crime e defesa da legalização das drogas",
+  "artigos": [
+   "287"
+  ],
+  "resultado": "Interpretação conforme",
+  "resumo": "O art. 287 não pode ser usado para punir a defesa pública da legalização das drogas, protegida pelas liberdades de expressão e de reunião.",
+  "url": "https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2017/02/Decision-ADPF-187.pdf"
+ },
+ {
+  "id": "ADI 7712",
+  "tema": "Lei estadual que cria crime",
+  "artigos": [
+   "250"
+  ],
+  "resultado": "Inconstitucional",
+  "resumo": "O STF invalidou trecho de lei de Goiás que criou crime de incêndio: só a União pode legislar sobre direito penal.",
+  "url": "https://noticias.stf.jus.br/postsnoticias/stf-invalida-norma-de-goias-que-criou-crime-de-incendio/"
+ }
+]

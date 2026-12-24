@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG do Código Penal do Brasil</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+<link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-dentro">
+    <div>
+      <h1><span aria-hidden="true">⚖️</span> RAG do Código Penal do Brasil</h1>
+      <p class="sub">Consulte crimes e penas em linguagem comum e anexe um PDF para saber se há indícios de inconstitucionalidade.</p>
+      <h2 class="contatos-titulo"><span aria-hidden="true">📞</span> Meus Contatos</h2>
+      <ul class="contatos">
+        <li><span aria-hidden="true">🌐</span> <a href="https://www.inforpop.com" target="_blank" rel="noopener">www.inforpop.com</a></li>
+        <li><span aria-hidden="true">📱</span> WhatsApp: <a href="https://wa.me/5521999618643" target="_blank" rel="noopener">55 21 99961-8643</a></li>
+        <li><span aria-hidden="true">✉️</span> <a href="mailto:inforpop@hotmail.com">inforpop@hotmail.com</a></li>
+        <li><span aria-hidden="true">🔗</span> LinkedIn: <a href="https://www.linkedin.com/in/pedro-paulo-ribeiro-pcd-1451498/" target="_blank" rel="noopener">Pedro Paulo Ribeiro</a></li>
+      </ul>
+    </div>
+    <img src="{{ url_for('static', filename='img/anexo.png') }}" width="576" height="212" alt="Qualidade, Agilidade e Simplicidade, ao lado do diploma de graduação em Ciência de Dados de Pedro Paulo Ribeiro, UNINASSAU">
+  </div>
+</header>
+
+<main>
+  <dl class="numeros">
+    <div><dt><span aria-hidden="true">📚</span> Artigos na base</dt><dd>{{ base.artigos|length }}</dd></div>
+    <div><dt><span aria-hidden="true">🏛️</span> Temas constitucionais verificados</dt><dd>{{ regras|length }}</dd></div>
+    <div><dt><span aria-hidden="true">🔨</span> Decisões do STF</dt><dd>{{ stf|length }}</dd></div>
+    <div><dt><span aria-hidden="true">📅</span> Base conferida em</dt><dd>{{ '/'.join(base.conferido_em.split('-')|reverse) }}</dd></div>
+  </dl>
+
+  <div class="abas" role="tablist" aria-label="Tipo de computação">
+    <button role="tab" id="aba-classica" aria-controls="painel-classica" aria-selected="true"><span aria-hidden="true">🖥️</span> Computação Clássica</button>
+    <button role="tab" id="aba-quantica" aria-controls="painel-quantica" aria-selected="false" tabindex="-1"><span aria-hidden="true">⚛️</span> Computação Quântica</button>
+  </div>
+
+  {% macro painel(modo) %}
+  <section class="painel {{ modo }}" id="painel-{{ modo }}" role="tabpanel" aria-labelledby="aba-{{ modo }}" data-modo="{{ modo }}" {{ 'hidden' if modo == 'quantica' }}>
+    <p class="como">
+      {% if modo == 'classica' %}A busca clássica (BM25) dá mais peso às palavras raras que a pergunta e o artigo têm em comum.
+      {% else %}Aqui a pergunta e cada artigo são gravados em qubits. O SWAP test mede a semelhança entre eles e a busca de Grover destaca os melhores. É uma simulação em computador comum, não um processador quântico real.{% endif %}
+    </p>
+    <div class="duas">
+      <div class="cartao">
+        <h2><span aria-hidden="true">💬</span> Consultar o Código Penal</h2>
+        <form class="consulta">
+          <label for="p-{{ modo }}">Sua pergunta ou o número do artigo</label>
+          <div class="linha">
+            <input id="p-{{ modo }}" name="pergunta" maxlength="500" autocomplete="off" placeholder="Ex.: qual a pena para golpe do Pix?" required>
+            <button class="principal">Consultar</button>
+          </div>
+        </form>
+        <div class="sugestoes" aria-label="Exemplos de perguntas">
+          {% for s in ['Qual a pena para quem furta um celular?', 'O que é legítima defesa?', 'cyberbullying', 'comprar produto roubado', 'art. 121-A'] %}<button type="button">{{ s }}</button>{% endfor %}
+        </div>
+        <div class="saida-consulta" aria-live="polite"></div>
+      </div>
+      <div class="cartao">
+        <h2><span aria-hidden="true">📎</span> Anexar PDF: é constitucional?</h2>
+        <form class="envio">
+          <label class="solta">
+            <input type="file" name="pdf" accept="application/pdf,.pdf">
+            <strong>Escolha um PDF ou solte aqui</strong>
+            <span class="nome">Até 10 MB e 80 páginas. O arquivo é lido na memória e não fica guardado.</span>
+          </label>
+          <button class="principal">Analisar PDF</button>
+        </form>
+        <p class="exemplos">Sem PDF à mão? Analise um exemplo:
+          <button type="button" data-ex="projeto_inconstitucional.pdf">com violações</button>
+          <button type="button" data-ex="projeto_constitucional.pdf">sem violações</button>
+          <button type="button" data-ex="lei_municipal_cria_crime.pdf">lei municipal</button>
+        </p>
+        <div class="saida-pdf" aria-live="polite"></div>
+      </div>
+    </div>
+
+    {% if modo == 'classica' %}
+    <div class="duas">
+      <div class="cartao"><h2><span aria-hidden="true">📊</span> Artigos da base por assunto</h2><div class="barras" data-grafico="titulos" data-unidade="artigos"></div></div>
+      <div class="cartao"><h2><span aria-hidden="true">⛓️</span> As 10 maiores penas da base</h2><p class="nota">Pena máxima em anos, na forma mais grave resumida na base.</p><div class="barras" data-grafico="penas" data-unidade="anos"></div></div>
+    </div>
+    {% else %}
+    <div class="duas">
+      <div class="cartao"><h2><span aria-hidden="true">🌀</span> Busca de Grover</h2><div class="grover"><p class="nota">Faça uma consulta nesta aba para ver a chance de medir os artigos certos crescer a cada iteração.</p></div></div>
+      <div class="cartao"><h2><span aria-hidden="true">🔬</span> Circuito do SWAP test</h2>
+        <svg class="circuito" viewBox="0 0 520 190" role="img" aria-label="Circuito: um qubit auxiliar com porta Hadamard, troca controlada entre os 6 qubits da pergunta e os 6 qubits do artigo, outra Hadamard e medição">
+          <g class="fio"><path d="M110 35H500M110 95H500M110 155H500"/></g>
+          <g class="rot"><text x="8" y="40">auxiliar |0⟩</text><text x="8" y="92">pergunta</text><text x="8" y="108">6 qubits</text><text x="8" y="152">artigo</text><text x="8" y="168">6 qubits</text></g>
+          <g class="porta"><rect x="150" y="17" width="36" height="36" rx="4"/><rect x="350" y="17" width="36" height="36" rx="4"/><rect x="430" y="17" width="46" height="36" rx="4"/></g>
+          <g class="let"><text x="168" y="41">H</text><text x="368" y="41">H</text><text x="453" y="41">mede</text></g>
+          <g class="cs"><path d="M268 35V155M260 87l16 16m0-16l-16 16M260 147l16 16m0-16l-16 16"/><circle cx="268" cy="35" r="6"/></g>
+          <text class="rot" x="282" y="129">troca controlada</text>
+        </svg>
+        <p class="nota">Quanto mais vezes o auxiliar é medido em 0, mais parecidos são os textos: semelhança = 2 × P(0) − 1.</p>
+        <p class="medida"></p>
+      </div>
+    </div>
+    {% endif %}
+  </section>
+  {% endmacro %}
+  {{ painel('classica') }}
+  {{ painel('quantica') }}
+
+  <div class="duas">
+    <section class="cartao">
+      <h2><span aria-hidden="true">🆚</span> Clássica e quântica lado a lado</h2>
+      <table>
+        <caption>Acertos em {{ avaliacao.total }} perguntas de teste</caption>
+        <thead><tr><th>Artigo certo</th><th>Clássica</th><th>Quântica simulada</th></tr></thead>
+        <tbody>
+          <tr><td>Em primeiro lugar</td><td>{{ avaliacao.classica.primeiro }} de {{ avaliacao.total }}</td><td>{{ avaliacao.quantica.primeiro }} de {{ avaliacao.total }}</td></tr>
+          <tr><td>Entre os três primeiros</td><td>{{ avaliacao.classica.tres }} de {{ avaliacao.total }}</td><td>{{ avaliacao.quantica.tres }} de {{ avaliacao.total }}</td></tr>
+        </tbody>
+      </table>
+      <p class="nota">Essas perguntas foram usadas para ajustar a busca, então com perguntas novas o acerto é menor. O resultado do PDF é o mesmo nas duas abas, porque vem das mesmas regras; muda o mapa de princípios.</p>
+    </section>
+    <section class="cartao">
+      <h2><span aria-hidden="true">🔨</span> O que o STF já decidiu</h2>
+      <ul class="stf">{% for s in stf %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.id }}</a> <b>{{ s.tema }}: {{ s.resultado|lower }}.</b> {{ s.resumo }}</li>{% endfor %}</ul>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <p><span aria-hidden="true">⚠️</span> <b>Ferramenta educativa.</b> A análise do PDF é uma triagem automática e não substitui parecer de advogado. Quem declara uma lei inconstitucional é o Poder Judiciário.</p>
+  <p>{% if base.tem_oficial %}Texto oficial do Planalto baixado em {{ base.oficial_em }}.{% else %}A base traz resumos didáticos, não o texto literal da lei.{% endif %}
+  Texto vigente: <a href="{{ base.fonte }}" target="_blank" rel="noopener">Código Penal no Planalto</a>.{% if ia %} As perguntas são enviadas à API da Anthropic para redigir a resposta; o PDF não é enviado.{% endif %}</p>
+  <p>Desenvolvido por Pedro Paulo Ribeiro.</p>
+</footer>
+<script id="dados" type="application/json">{{ graficos|tojson }}</script>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

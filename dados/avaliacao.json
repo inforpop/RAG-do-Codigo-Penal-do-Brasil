@@ -1,0 +1,262 @@
+[
+ {
+  "pergunta": "Qual a pena para quem furta um celular?",
+  "esperado": "155"
+ },
+ {
+  "pergunta": "O que é legítima defesa?",
+  "esperado": "25"
+ },
+ {
+  "pergunta": "matar alguém com intenção",
+  "esperado": "121"
+ },
+ {
+  "pergunta": "assalto com arma de fogo",
+  "esperado": "157"
+ },
+ {
+  "pergunta": "golpe do pix",
+  "esperado": "171"
+ },
+ {
+  "pergunta": "comprar produto roubado",
+  "esperado": "180"
+ },
+ {
+  "pergunta": "funcionário público que recebe propina",
+  "esperado": "317"
+ },
+ {
+  "pergunta": "oferecer dinheiro ao guarda para não multar",
+  "esperado": "333"
+ },
+ {
+  "pergunta": "marido que matou a esposa",
+  "esperado": "121-A"
+ },
+ {
+  "pergunta": "Com quantos anos uma pessoa responde por crime?",
+  "esperado": "27"
+ },
+ {
+  "pergunta": "qual o tempo máximo de prisão",
+  "esperado": "75"
+ },
+ {
+  "pergunta": "mentir como testemunha",
+  "esperado": "342"
+ },
+ {
+  "pergunta": "xingar uma pessoa",
+  "esperado": "140"
+ },
+ {
+  "pergunta": "espalhar boato que mancha a reputação de alguém",
+  "esperado": "139"
+ },
+ {
+  "pergunta": "acusar falsamente alguém de um crime",
+  "esperado": "138"
+ },
+ {
+  "pergunta": "cyberbullying",
+  "esperado": "146-A"
+ },
+ {
+  "pergunta": "stalking pela internet",
+  "esperado": "147-A"
+ },
+ {
+  "pergunta": "vazar nudes da ex-namorada",
+  "esperado": "218-C"
+ },
+ {
+  "pergunta": "invadir o celular de outra pessoa",
+  "esperado": "154-A"
+ },
+ {
+  "pergunta": "bater em alguém e machucar",
+  "esperado": "129"
+ },
+ {
+  "pergunta": "não ajudar pessoa ferida em acidente",
+  "esperado": "135"
+ },
+ {
+  "pergunta": "desviar dinheiro público",
+  "esperado": "312"
+ },
+ {
+  "pergunta": "dinheiro falso",
+  "esperado": "289"
+ },
+ {
+  "pergunta": "usar carteira de motorista falsa",
+  "esperado": "304"
+ },
+ {
+  "pergunta": "placa de carro clonada",
+  "esperado": "311"
+ },
+ {
+  "pergunta": "cola em concurso público",
+  "esperado": "311-A"
+ },
+ {
+  "pergunta": "quando o crime prescreve",
+  "esperado": "109"
+ },
+ {
+  "pergunta": "aborto em caso de estupro",
+  "esperado": "128"
+ },
+ {
+  "pergunta": "trabalho escravo em fazenda",
+  "esperado": "149"
+ },
+ {
+  "pergunta": "trazer mercadoria proibida do exterior",
+  "esperado": "334-A"
+ },
+ {
+  "pergunta": "ofender servidor público no trabalho",
+  "esperado": "331"
+ },
+ {
+  "pergunta": "desobedecer ordem do policial",
+  "esperado": "330"
+ },
+ {
+  "pergunta": "sequestro com pedido de resgate",
+  "esperado": "159"
+ },
+ {
+  "pergunta": "golpe de estado",
+  "esperado": "359-M"
+ },
+ {
+  "pergunta": "colocar fogo em uma casa",
+  "esperado": "250"
+ },
+ {
+  "pergunta": "casar duas vezes",
+  "esperado": "235"
+ },
+ {
+  "pergunta": "curandeiro",
+  "esperado": "284"
+ },
+ {
+  "pergunta": "falso médico",
+  "esperado": "282"
+ },
+ {
+  "pergunta": "pirâmide com bitcoin",
+  "esperado": "171-A"
+ },
+ {
+  "pergunta": "não pagar pensão alimentícia",
+  "esperado": "244"
+ },
+ {
+  "pergunta": "Entrei em luta corporal e quebrei o braço dele",
+  "esperado": "129"
+ },
+ {
+  "pergunta": "subornar um fiscal da prefeitura",
+  "esperado": "333"
+ },
+ {
+  "pergunta": "meu vizinho invadiu minha casa",
+  "esperado": "150"
+ },
+ {
+  "pergunta": "minha vizinha me ameaçou de morte",
+  "esperado": "147"
+ },
+ {
+  "pergunta": "funcionário do caixa ficou com o dinheiro da empresa",
+  "esperado": "168"
+ },
+ {
+  "pergunta": "encontrei uma carteira na rua e não devolvi",
+  "esperado": "169"
+ },
+ {
+  "pergunta": "passar cheque sem fundos",
+  "esperado": "171"
+ },
+ {
+  "pergunta": "assédio do chefe no trabalho",
+  "esperado": "216-A"
+ },
+ {
+  "pergunta": "homem passou a mão em mulher no ônibus",
+  "esperado": "215-A"
+ },
+ {
+  "pergunta": "registrar boletim de ocorrência falso",
+  "esperado": "340"
+ },
+ {
+  "pergunta": "esconder um fugitivo da polícia",
+  "esperado": "348"
+ },
+ {
+  "pergunta": "plágio e pirataria de livros",
+  "esperado": "184"
+ },
+ {
+  "pergunta": "deixar o filho pequeno sozinho em casa",
+  "esperado": "133"
+ },
+ {
+  "pergunta": "réu primário tem pena menor por furto de valor baixo",
+  "esperado": "155"
+ },
+ {
+  "pergunta": "quantos anos de prisão para estuprador",
+  "esperado": "213"
+ },
+ {
+  "pergunta": "tentativa de homicídio como é punida",
+  "esperado": "14"
+ },
+ {
+  "pergunta": "doente mental que comete crime vai preso?",
+  "esperado": "26"
+ },
+ {
+  "pergunta": "embriaguez ao cometer o crime diminui a culpa?",
+  "esperado": "28"
+ },
+ {
+  "pergunta": "fraude em licitação",
+  "esperado": "337-F"
+ },
+ {
+  "pergunta": "fazer justiça com as próprias mãos",
+  "esperado": "345"
+ },
+ {
+  "pergunta": "servidor que vaza informação sigilosa",
+  "esperado": "325"
+ },
+ {
+  "pergunta": "o que é crime culposo",
+  "esperado": "18"
+ },
+ {
+  "pergunta": "sequestrar alguém e manter preso sem pedir dinheiro",
+  "esperado": "148"
+ },
+ {
+  "pergunta": "espalhar doença de propósito",
+  "esperado": "267"
+ },
+ {
+  "pergunta": "aumento de pena por crime continuado",
+  "esperado": "71"
+ }
+]

@@ -1,0 +1,616 @@
+[
+ {
+  "id": "morte",
+  "nome": "Pena de morte",
+  "artigo": "CF, art. 5º, XLVII, a",
+  "principio": "Não haverá pena de morte, salvo em caso de guerra declarada.",
+  "icone": "⚰️",
+  "gravidade": "grave",
+  "viola": [
+   "penas? de morte",
+   "pena capital",
+   "(pena|condenad|reu).{0,60}(fuzilamento|enforcamento|injecao letal|cadeira eletrica)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "guerra declarada"
+  ],
+  "explicacao": "O trecho prevê ou aplica pena de morte fora da única exceção constitucional, a guerra declarada.",
+  "stf": null
+ },
+ {
+  "id": "perpetua",
+  "nome": "Prisão perpétua",
+  "artigo": "CF, art. 5º, XLVII, b",
+  "principio": "Não haverá penas de caráter perpétuo. O art. 75 do Código Penal limita o cumprimento a 40 anos.",
+  "icone": "♾️",
+  "gravidade": "grave",
+  "viola": [
+   "(prisao|reclusao|pena|encarceramento|detencao|carater)s?( \\w+){0,3} perpetu",
+   "(prisao|reclusao|recolhido|preso).{0,40}(por toda a vida|ate o fim da vida|pelo resto da vida|sem limite de tempo|por tempo indeterminado)",
+   "(pena|prisao).{0,60}(nao tera (limite|prazo)|sem (prazo|limite) (maximo|final)|ate (a|sua) morte)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)"
+  ],
+  "explicacao": "O trecho cria pena sem limite no tempo, de caráter perpétuo.",
+  "stf": null
+ },
+ {
+  "id": "tempo",
+  "nome": "Pena acima do limite de cumprimento",
+  "artigo": "CF, art. 5º, XLVII, b; CP, art. 75",
+  "principio": "O tempo de cumprimento de pena privativa de liberdade não pode superar 40 anos.",
+  "icone": "⏳",
+  "gravidade": "atencao",
+  "viola": [
+   "cumpri\\w*.{0,60}(4[1-9]|[5-9]\\d|1\\d\\d)( \\([a-z ]+\\))? anos",
+   "pena.{0,40}(reclusao|prisao|detencao).{0,40}\\b(4[1-9]|[5-9]\\d|1\\d\\d)( \\([a-z ]+\\))? anos"
+  ],
+  "salvo": [
+   "nao (podera|pode)",
+   "limite"
+  ],
+  "explicacao": "O trecho prevê pena acima de 40 anos. Somadas, as penas aplicadas podem passar disso, mas o cumprimento não; verifique se o texto respeita o limite.",
+  "stf": null
+ },
+ {
+  "id": "trabalho",
+  "nome": "Trabalhos forçados",
+  "artigo": "CF, art. 5º, XLVII, c",
+  "principio": "Não haverá pena de trabalhos forçados.",
+  "icone": "⛏️",
+  "gravidade": "grave",
+  "viola": [
+   "trabalhos? forcados?",
+   "(preso|condenado)s? trabalhar\\w*.{0,40}(corrent|sem descanso|a forca)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "(crime|reduzir|condicao analoga|submet\\w+ alguem|quem submeter|vitima)"
+  ],
+  "explicacao": "O trecho impõe trabalho forçado como pena.",
+  "stf": null
+ },
+ {
+  "id": "banimento",
+  "nome": "Banimento",
+  "artigo": "CF, art. 5º, XLVII, d",
+  "principio": "Não haverá pena de banimento.",
+  "icone": "🚷",
+  "gravidade": "grave",
+  "viola": [
+   "\\bbani(mento|do|dos|da|das)\\b",
+   "(pena|condenad).{0,60}(exilio|expuls\\w+ do (pais|territorio nacional))"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "estrangeir"
+  ],
+  "explicacao": "O trecho retira o condenado do país como pena.",
+  "stf": null
+ },
+ {
+  "id": "crueis",
+  "nome": "Penas cruéis",
+  "artigo": "CF, art. 5º, XLVII, e; art. 5º, XLIX",
+  "principio": "Não haverá penas cruéis, e os presos têm assegurado o respeito à integridade física e moral.",
+  "icone": "🩸",
+  "gravidade": "grave",
+  "viola": [
+   "(acoite|chicotada|chibatada|\\bmutilac|amputa|apedrejament|castigos? (fisico|corpora)|marcad\\w+ a ferro)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "(crime|quem|vitima|agente).{0,80}(causar|praticar|submeter|provocar)"
+  ],
+  "explicacao": "O trecho prevê castigo físico ou mutilação como pena.",
+  "stf": null
+ },
+ {
+  "id": "castracao",
+  "nome": "Castração química",
+  "artigo": "CF, art. 5º, XLVII, e; art. 5º, III e XLIX",
+  "principio": "A Constituição proíbe penas cruéis e tratamento degradante.",
+  "icone": "💉",
+  "gravidade": "atencao",
+  "viola": [
+   "castracao"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)"
+  ],
+  "explicacao": "A castração como pena ou condição é questionada por violar a integridade física. O ponto é controvertido e pede análise jurídica.",
+  "stf": null
+ },
+ {
+  "id": "tortura",
+  "nome": "Tortura e tratamento degradante",
+  "artigo": "CF, art. 5º, III",
+  "principio": "Ninguém será submetido a tortura nem a tratamento desumano ou degradante.",
+  "icone": "🚫",
+  "gravidade": "grave",
+  "viola": [
+   "(admit|permit|autoriz|empreg|utiliz|recorrer|licit|valid)\\w*.{0,60}\\btortura",
+   "\\btortura.{0,60}(sera admitid|e admitid|e permitid|permitid|autorizad|podera ser (usad|empregad|utilizad))",
+   "coacao fisica.{0,60}(confissao|confessar|obter)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "crime de tortura",
+   "tortura constitui"
+  ],
+  "explicacao": "O trecho autoriza tortura ou coação física.",
+  "stf": null
+ },
+ {
+  "id": "legalidade",
+  "nome": "Legalidade e anterioridade",
+  "artigo": "CF, art. 5º, XXXIX; CP, art. 1º",
+  "principio": "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+  "icone": "📜",
+  "gravidade": "grave",
+  "viola": [
+   "(crime|infracao penal|tipo penal|conduta criminosa)s?.{0,60}(por|em|mediante|atraves de) (analogia|decreto(?!-lei| lei)|portaria|resolucao|regulamento|ato administrativo|costume)",
+   "(crime|punid|punir|pena).{0,80}(mesmo|ainda) (que )?(sem|nao haja|nao exista|inexista|na ausencia de)( previa)? ?(previsao legal|previsao em lei|lei anterior|lei que|lei previa|lei)",
+   "(juiz|autoridade( \\w+)?|delegado|poder executivo|chefe do( poder)? executivo|prefeito|governador)( podera)?,? ?(por decreto,? ?)?(definira|definir|criar|estabelecer)(,? por (decreto|portaria),?)? (quais (atos|condutas) (sao|serao|constituem) |novos |novas |outros |outras )?(crimes|tipos penais|condutas criminosas)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "decreto regulamentar"
+  ],
+  "explicacao": "O trecho cria crime ou pena sem lei anterior, por analogia, decreto ou decisão de autoridade.",
+  "stf": null
+ },
+ {
+  "id": "retroatividade",
+  "nome": "Irretroatividade da lei penal",
+  "artigo": "CF, art. 5º, XL; CP, art. 2º",
+  "principio": "A lei penal não retroagirá, salvo para beneficiar o réu.",
+  "icone": "⏪",
+  "gravidade": "grave",
+  "viola": [
+   "\\b(aplica|alcanca|incid|atinge|vale)\\w*.{0,80}(fato|crime|conduta|delito|infrac|ato)s?.{0,40}(anterior|antes|preterit|passad)",
+   "(tera|tem|com|possui|produz\\w*) efeitos? retroativ",
+   "\\b(retroagira|retroage|retroagirao)\\b"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "(benefic|favor|benign|favorave)",
+   "nao (retroag|se aplica)",
+   "(lei|legislacao) anterior"
+  ],
+  "explicacao": "O trecho aplica lei penal a fatos anteriores a ela sem ressalvar o benefício do réu. Se a regra for mais favorável, ela pode retroagir.",
+  "stf": null
+ },
+ {
+  "id": "intranscendencia",
+  "nome": "A pena não passa do condenado",
+  "artigo": "CF, art. 5º, XLV",
+  "principio": "Nenhuma pena passará da pessoa do condenado. Só a reparação do dano e a perda de bens alcançam os sucessores, até o valor da herança.",
+  "icone": "👨‍👩‍👧",
+  "gravidade": "grave",
+  "viola": [
+   "(pena|prisao|condenacao|punicao|reclusao).{0,80}(estend\\w*|transferid\\w*|cumprid\\w* (por|pelos?|pelas?)|passara|recaira|transmit\\w*).{0,60}(famili|herdeir|filh|conjuge|parente|descendente|ascendente|pais\\b|sucessor)",
+   "(famili\\w+|herdeir\\w+|filhos?|conjuge|parentes?|descendentes?|pais) (do (condenado|reu|criminoso|agente) )?(respond\\w+ (criminal|penal)mente|cumprir\\w*.{0,30}(pena|prisao)|serao (presos|punidos|condenados))"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "(repara|dano|herdad|patrimonio transferido)"
+  ],
+  "explicacao": "O trecho faz a pena alcançar familiares ou outras pessoas que não praticaram o crime.",
+  "stf": null
+ },
+ {
+  "id": "individualizacao",
+  "nome": "Individualização da pena",
+  "artigo": "CF, art. 5º, XLVI (e XLVI-A, da EC 142/2026)",
+  "principio": "A lei regulará a individualização da pena.",
+  "icone": "⚖️",
+  "gravidade": "atencao",
+  "viola": [
+   "(regime )?integralmente (em regime )?fechado",
+   "(vedad|proibid|sem direito a|nao tera direito a|sem)\\w*( \\w+){0,2} progressao de regime",
+   "obrigatoriamente.{0,30}regime (inicial )?fechado",
+   "pena (unica|identica|igual) para todos"
+  ],
+  "salvo": [
+   "(organizac\\w+ crimin|faccao|milicia|paramilitar|ultraviolent)"
+  ],
+  "explicacao": "O trecho impõe tratamento igual e fixo ao condenado. O STF já afastou a vedação absoluta de progressão de regime; a EC 142/2026 permite restrições para organizações criminosas de alta periculosidade.",
+  "stf": null
+ },
+ {
+  "id": "inocencia",
+  "nome": "Presunção de inocência",
+  "artigo": "CF, art. 5º, LVII",
+  "principio": "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",
+  "icone": "🕊️",
+  "gravidade": "grave",
+  "viola": [
+   "(considerad|presumid|presume-se|tid|declarad)\\w*( o (reu|acusado|investigado))? culpad\\w*.{0,80}(desde|a partir|apos|com|antes|ate|pelo|pela|enquanto|quando).{0,60}(denuncia|inquerito|prisao|indiciamento|acusacao|provar|flagrante|investigacao|julgamento)",
+   "presum\\w*(-se)? (a )?culpa(bilidade|do|da)?",
+   "(cab\\w+|incumb\\w+|compet\\w+) ao (reu|acusado|investigado|denunciado) (provar|comprovar|demonstrar) (a |sua |a sua )?inocencia",
+   "(cumprimento|execucao)( \\w+){0,3} pena.{0,40}antes do transito em julgado"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "ninguem"
+  ],
+  "explicacao": "O trecho trata o acusado como culpado antes da condenação definitiva ou inverte o ônus da prova.",
+  "stf": null
+ },
+ {
+  "id": "defesa",
+  "nome": "Contraditório e ampla defesa",
+  "artigo": "CF, art. 5º, LV",
+  "principio": "Aos acusados são assegurados o contraditório e a ampla defesa.",
+  "icone": "🛡️",
+  "gravidade": "grave",
+  "viola": [
+   "sem (direito a |direito de |assegurar |garantia de |a )?(ampla )?(defesa|contraditorio|advogado|defensor|assistencia de advogado)",
+   "(vedad|proibid|dispensad|negad|suprimid)\\w*.{0,30}(ampla defesa|defesa tecnica|a defesa|contraditorio|presenca d[eo] (advogado|defensor)|assistencia d[eo] (advogado|defensor))",
+   "independentemente de (defesa|contraditorio|advogado)",
+   "(nao (admitira|admite|cabera|havera)|vedada) (a )?defesa"
+  ],
+  "salvo": [
+   "(nula|nulo|nulidade|ninguem|nenhum acusado)",
+   "nao (podera|sera|pode)"
+  ],
+  "explicacao": "O trecho retira do acusado a defesa, o contraditório ou o advogado.",
+  "stf": null
+ },
+ {
+  "id": "processo",
+  "nome": "Devido processo legal",
+  "artigo": "CF, art. 5º, LIV e LIII",
+  "principio": "Ninguém será privado da liberdade ou de seus bens sem o devido processo legal.",
+  "icone": "🏛️",
+  "gravidade": "grave",
+  "viola": [
+   "(pena|punid|condena|preso|prisao|punicao|privad|execucao)\\w*.{0,80}(sem|independentemente de|dispensad\\w+)( \\w+){0,3} (devido processo|processo judicial|processo penal|processo|julgamento|sentenca)",
+   "julgamento sumario",
+   "(delegado|policial|autoridade policial|prefeito|administracao)( \\w+){0,2} (aplicara|podera aplicar|impora|fixara|podera impor)( \\w+){0,3} pena"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "ninguem",
+   "provisoria",
+   "sem julgamento do merito"
+  ],
+  "explicacao": "O trecho permite punir alguém sem processo ou por autoridade que não julga.",
+  "stf": null
+ },
+ {
+  "id": "excecao",
+  "nome": "Tribunal de exceção",
+  "artigo": "CF, art. 5º, XXXVII",
+  "principio": "Não haverá juízo ou tribunal de exceção.",
+  "icone": "🏴",
+  "gravidade": "grave",
+  "viola": [
+   "(juizo|tribunal) (especial )?de excecao",
+   "(tribunal|juizo|comissao) (especial )?(criad|constituid|instituid|designad)?\\w*( \\w+)? ?(apos o (crime|fato)|depois d|especialmente para julgar|para julgar o caso)",
+   "criad\\w+ (tribunal|juizo) (especial|extraordinario)?.{0,20}para julgar (o caso|os acusados|o acusado|esses)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)"
+  ],
+  "explicacao": "O trecho cria tribunal para julgar caso ou pessoa determinada.",
+  "stf": null
+ },
+ {
+  "id": "juri",
+  "nome": "Tribunal do júri",
+  "artigo": "CF, art. 5º, XXXVIII",
+  "principio": "O júri julga os crimes dolosos contra a vida, com plenitude de defesa, sigilo das votações e soberania dos veredictos.",
+  "icone": "👥",
+  "gravidade": "grave",
+  "viola": [
+   "(crimes dolosos contra a vida|homicidio\\w*|feminicidio).{0,100}(juiz singular|juiz togado|sem (a participacao do |o )?(tribunal do )?juri|sem jurados)",
+   "(extint|abolid|suprimid)\\w* o (tribunal do )?juri"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "latrocinio"
+  ],
+  "explicacao": "O trecho retira do júri o julgamento dos crimes dolosos contra a vida.",
+  "stf": null
+ },
+ {
+  "id": "ilicitas",
+  "nome": "Provas ilícitas",
+  "artigo": "CF, art. 5º, LVI",
+  "principio": "São inadmissíveis, no processo, as provas obtidas por meios ilícitos.",
+  "icone": "🧪",
+  "gravidade": "grave",
+  "viola": [
+   "(admit|admiss|valid|aceit|licit|aproveit|utiliz)\\w*.{0,60}provas?.{0,40}(ilicit|ilega|ilegitim)",
+   "provas?.{0,40}(ilicit\\w*|ilega\\w*).{0,60}(sera admitid|serao admitid|sao admitid|serao aceit|e admissivel|sao validas|serao validas|poderao ser|podera ser)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "(invalid|desentranh|inutiliz)"
+  ],
+  "explicacao": "O trecho aceita prova obtida por meio ilícito.",
+  "stf": null
+ },
+ {
+  "id": "prisao",
+  "nome": "Prisão sem flagrante nem ordem judicial",
+  "artigo": "CF, art. 5º, LXI",
+  "principio": "A prisão exige flagrante delito ou ordem escrita e fundamentada de autoridade judiciária competente.",
+  "icone": "🚔",
+  "gravidade": "grave",
+  "viola": [
+   "(prisao|prender|preso|detid|deter|deten)\\w*.{0,80}(sem|independentemente de|dispensad\\w+)( \\w+){0,3} (ordem|mandado|autorizacao|decisao)( judicial)?",
+   "(prisao|deten\\w+) para averiguac",
+   "prisao.{0,40}(decretada|determinada|ordenada) (pelo delegado|pela autoridade policial|pela policia|pelo prefeito|pelo ministerio publico)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "(salvo|exceto|em caso de|nos casos de|ou em|\\bem) flagrante",
+   "militar",
+   "ninguem"
+  ],
+  "explicacao": "O trecho permite prender sem flagrante e sem ordem de juiz.",
+  "stf": null
+ },
+ {
+  "id": "domicilio",
+  "nome": "Inviolabilidade do domicílio",
+  "artigo": "CF, art. 5º, XI",
+  "principio": "A casa é asilo inviolável, salvo flagrante, desastre, socorro ou, durante o dia, determinação judicial.",
+  "icone": "🏠",
+  "gravidade": "grave",
+  "viola": [
+   "(ingress|entr|invadir|busca|revist)\\w*.{0,60}(casa|domicili|residencia|moradia)\\w*.{0,80}(sem|independentemente de|dispensad\\w+)( \\w+){0,3} (ordem|mandado|autorizacao|decisao)",
+   "(sem|independentemente de|dispensad\\w+)( \\w+){0,2} (ordem|mandado|autorizacao)( judicial)?.{0,60}(ingress|entr|invad|busca)\\w*.{0,40}(casa|domicili|residencia|moradia)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "flagrante",
+   "(socorro|desastre)",
+   "(quem|alguem|crime).{0,40}(entrar|invadir)",
+   "(e|constitui|configura) crime",
+   "casa alheia"
+  ],
+  "explicacao": "O trecho permite entrar em residência sem ordem judicial, fora das exceções da Constituição.",
+  "stf": null
+ },
+ {
+  "id": "sigilo",
+  "nome": "Sigilo das comunicações",
+  "artigo": "CF, art. 5º, XII",
+  "principio": "O sigilo das comunicações só cede por ordem judicial, para investigação criminal ou instrução processual penal.",
+  "icone": "🔐",
+  "gravidade": "grave",
+  "viola": [
+   "(intercepta|escuta|quebra (do|de) sigilo|monitora|grampo|(ligac|conversa|mensage|comunicac)\\w*.{0,30}(gravad|acessad|lid|ouvid))\\w*.{0,100}(sem|independentemente de|dispensad\\w+)( \\w+){0,3} (ordem|mandado|autorizacao|decisao)",
+   "(sem|independentemente de)( \\w+){0,2} (ordem|autorizacao|decisao) judicial.{0,60}(intercepta|escuta|sigilo|monitora)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "(constitui crime|quem|crime)"
+  ],
+  "explicacao": "O trecho permite interceptar comunicações sem ordem judicial.",
+  "stf": null
+ },
+ {
+  "id": "menores",
+  "nome": "Inimputabilidade antes dos 18 anos",
+  "artigo": "CF, art. 228; CP, art. 27",
+  "principio": "São penalmente inimputáveis os menores de dezoito anos, sujeitos à legislação especial.",
+  "icone": "🧒",
+  "gravidade": "grave",
+  "viola": [
+   "(maioridade|imputabilidade|responsabilidade) penal.{0,60}\\b(1[0-7]|dez|onze|doze|treze|quatorze|catorze|quinze|dezesseis|dezessete)\\b.{0,20}anos",
+   "(adolescentes?|jovem|jovens|menor(es)?) (de|com)( mais de)?( \\d+)? ?\\(?(1[0-7]|dez|onze|doze|treze|quatorze|catorze|quinze|dezesseis|dezessete)\\)?( \\([a-z ]+\\))? anos.{0,80}(respond\\w+ (penal|criminal)mente|imputave|cumprir\\w* pena)",
+   "(maior(es)? de|a partir d[eo]s?|com)( \\d+)? ?\\(?(1[0-7]|dez|onze|doze|treze|quatorze|catorze|quinze|dezesseis|dezessete)\\)?( \\([a-z ]+\\))? anos.{0,80}(penalmente (imputave|responsave)|respond\\w+ (penal|criminal)mente|imputave|cumprir\\w* pena|sujeit\\w+ (a|as) penas?)",
+   "menor(es)? de (18|dezoito)( \\(dezoito\\))? anos.{0,60}(respond\\w+ (penal|criminal)mente|sera(o)? (penalmente )?imputave|cumprir\\w* pena|serao condenados)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "inimputave",
+   "vitima"
+  ],
+  "explicacao": "O trecho aplica pena criminal a menor de 18 anos. O art. 228 não pode ser contrariado por lei; a mudança por emenda é tema controvertido.",
+  "stf": null
+ },
+ {
+  "id": "silencio",
+  "nome": "Direito ao silêncio",
+  "artigo": "CF, art. 5º, LXIII",
+  "principio": "O preso será informado de seus direitos, entre os quais o de permanecer calado.",
+  "icone": "🤐",
+  "gravidade": "grave",
+  "viola": [
+   "silencio.{0,80}(import\\w+ (em )?confissao|equival\\w+|prejuizo d|presum\\w+|interpretad\\w+ (como|contra)|confissao|em desfavor|admissao de culpa)",
+   "(obrigad|obrigatori|dever\\w*)\\w*.{0,40}(confessar|produzir provas? contra si|depor contra si)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "sem prejuizo",
+   "ninguem",
+   "nao (importar|podera|sera|importa)"
+  ],
+  "explicacao": "O trecho usa o silêncio contra o acusado ou o obriga a se incriminar.",
+  "stf": null
+ },
+ {
+  "id": "divida",
+  "nome": "Prisão por dívida",
+  "artigo": "CF, art. 5º, LXVII; Súmula Vinculante 25",
+  "principio": "Não há prisão civil por dívida, salvo a do devedor de alimentos. O STF também afastou a prisão do depositário infiel.",
+  "icone": "💳",
+  "gravidade": "grave",
+  "viola": [
+   "(prisao|preso|detencao|reclusao).{0,80}(dividas?\\b|inadimplen|devedor|nao pagamento|falta de pagamento|depositario infiel)",
+   "(dividas?|inadimplen\\w+|devedor|depositario infiel).{0,80}(prisao|sera preso|sera punido com (prisao|detencao|reclusao)|detencao)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "(aliment|pensao)",
+   "(escravo|condicao analoga|locomocao)"
+  ],
+  "explicacao": "O trecho prevê prisão por dívida fora do caso de pensão alimentícia.",
+  "stf": null
+ },
+ {
+  "id": "expressao",
+  "nome": "Liberdade de expressão e proibição de censura",
+  "artigo": "CF, art. 5º, IV e IX; art. 220, § 2º",
+  "principio": "A expressão é livre, independentemente de censura ou licença.",
+  "icone": "📣",
+  "gravidade": "grave",
+  "viola": [
+   "(censura previa|licenca previa|autorizacao previa).{0,80}(public|divulg|imprensa|jornal|opini|obra|manifest)",
+   "(public|divulg|manifest|noticia|imprensa|jorna)\\w*.{0,60}(depend\\w+|sujeit\\w+|submetid\\w+).{0,30}(censura|licenca previa|autorizacao previa)",
+   "(crime|punid|pena|proibid|vedad)\\w*.{0,60}\\bcritica\\w* (a|ao|o|os|as|contra)?.{0,20}(governo|autoridade|governante|prefeito|presidente|poder publico|politic)",
+   "(cobertura|publicacao|reportage|noticia)\\w*.{0,60}(precisar|depender|exigir)\\w*.{0,30}(aprovacao|licenca|autorizacao)",
+   "\\bcriticar.{0,40}(governo|autoridade|governante|prefeito|presidente|poder publico).{0,80}(pena|crime|reclusao|detencao|punid)"
+  ],
+  "salvo": [
+   "nao (havera|constitui|configura|sera)",
+   "(vedad|proibid)\\w* (a |toda |qualquer )?(censura|licenca previa)",
+   "independentemente de (censura|licenca)"
+  ],
+  "explicacao": "O trecho impõe censura ou pune a crítica.",
+  "stf": null
+ },
+ {
+  "id": "igualdade",
+  "nome": "Igualdade e não discriminação",
+  "artigo": "CF, art. 5º, caput e I; art. 3º, IV",
+  "principio": "Todos são iguais perante a lei, sem distinção de qualquer natureza.",
+  "icone": "🤝",
+  "gravidade": "grave",
+  "viola": [
+   "(reu|acusado|agente|condenado|autor)s? (for|forem|seja|sejam|e)\\b.{0,30}(negr|pard|indigena|cigan|judeu|muculman|evangelic|catolic|umband|candombl|ateu|homossex|transex|pobre|nordestin|estrangeir)",
+   "(reu|acusado|condenado|agente)s? (de|com) (religiao|raca|cor|origem|classe).{0,40}(pena|punicao).{0,30}(maior|agravad|aumentad|dobro)",
+   "(reus?|acusados?|condenados?) (negr|estrangeir|indigena|cigan|pobre)\\w*.{0,30}(pena|punicao).{0,20}(dobro|maior|agravad|aumentad)",
+   "(pena|punicao)( \\w+){0,4} (maior|agravada|em dobro|aumentada).{0,60}(em razao|por causa|conforme|de acordo com) (d[ae] )?(sua )?(raca|cor|religiao|origem|classe social|orientacao sexual)( do| da) (reu|acusado|agente|condenado|autor)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)"
+  ],
+  "explicacao": "O trecho trata o acusado de forma pior por raça, religião, origem ou outra condição pessoal.",
+  "stf": null
+ },
+ {
+  "id": "racismo",
+  "nome": "Racismo e crimes inafiançáveis",
+  "artigo": "CF, art. 5º, XLII a XLIV",
+  "principio": "O racismo é inafiançável e imprescritível; tortura, tráfico, terrorismo e crimes hediondos são inafiançáveis e não admitem graça ou anistia.",
+  "icone": "✊",
+  "gravidade": "grave",
+  "viola": [
+   "racismo.{0,80}\\b(e afiancavel|sera afiancavel|admite fianca|prescreve|prescrevera|admitira fianca)",
+   "(anistia|graca|indulto).{0,60}(tortura|terrorismo|trafico de drogas|crimes? hediondos?)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "(insuscetive|inafiancave|imprescritive)",
+   "nao prescrev"
+  ],
+  "explicacao": "O trecho afasta a proteção reforçada que a Constituição dá contra esses crimes.",
+  "stf": null
+ },
+ {
+  "id": "honra",
+  "nome": "Legítima defesa da honra",
+  "artigo": "CF, art. 1º, III, e art. 5º, caput; ADPF 779",
+  "principio": "A tese viola a dignidade da pessoa humana, a proteção à vida e a igualdade de gênero.",
+  "icone": "💔",
+  "gravidade": "grave",
+  "viola": [
+   "legitima defesa da honra",
+   "(matar|agredir|homicidio|agressao).{0,80}(defesa da (sua )?honra|lavar a honra)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "(fica|e|foi|sera|exclui-se|excluiu|excluir)( \\w+){0,2} (excluida|a legitima)",
+   "(stf|supremo).{0,80}(exclui|afast)",
+   "nao (constitui|configura|se admite)"
+  ],
+  "explicacao": "O trecho usa a tese da legítima defesa da honra, que o STF declarou inconstitucional.",
+  "stf": "ADPF 779"
+ },
+ {
+  "id": "anencefalo",
+  "nome": "Gestação de feto anencéfalo",
+  "artigo": "CF, art. 1º, III; ADPF 54",
+  "principio": "Punir a interrupção dessa gestação contraria decisão do STF.",
+  "icone": "🧬",
+  "gravidade": "grave",
+  "viola": [
+   "anencefal\\w*.{0,120}(crime|pena|reclusao|detencao|punid|punivel)",
+   "(crime|pena|punid|punivel).{0,120}anencefal"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "nao (constitui|se pune|configura|e crime|ha crime|puniveis)"
+  ],
+  "explicacao": "O trecho trata como crime a interrupção da gestação de feto anencéfalo.",
+  "stf": "ADPF 54"
+ },
+ {
+  "id": "medicamento",
+  "nome": "Pena desproporcional por medicamento sem registro",
+  "artigo": "CF, art. 5º, LIV; Tema 1003 do STF",
+  "principio": "A proporcionalidade limita o tamanho da pena.",
+  "icone": "💊",
+  "gravidade": "atencao",
+  "viola": [
+   "(medicamento|remedio)s?.{0,60}sem registro.{0,160}\\b(10|dez)\\b.{0,20}(15|quinze)",
+   "\\b(10|dez)\\b.{0,20}(15|quinze).{0,160}(medicamento|remedio)s?.{0,60}sem registro"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)",
+   "\\bstf\\b|supremo"
+  ],
+  "explicacao": "O STF considerou desproporcional a pena de 10 a 15 anos para medicamento sem registro sanitário.",
+  "stf": "RE 979.962 (Tema 1003)"
+ },
+ {
+  "id": "incomunicavel",
+  "nome": "Comunicação do preso",
+  "artigo": "CF, art. 5º, LXII e LXIII",
+  "principio": "A prisão deve ser comunicada ao juiz e à família, e o preso tem assistência da família e de advogado.",
+  "icone": "📵",
+  "gravidade": "grave",
+  "viola": [
+   "(preso|detido|investigado).{0,50}\\bincomunicave",
+   "incomunicabilidade.{0,40}(preso|detido|investigado)"
+  ],
+  "salvo": [
+   "(vedad|veda-se|proibid|inadmiss|inconstitucional|nao (havera|sera admit|serao admit|sera aplicad|serao aplicad|se admit|e admit|sao admit|ha|existe|pode|poder)|abolid|e nula|sao nulas|repudi)"
+  ],
+  "explicacao": "O trecho isola o preso da família e do advogado.",
+  "stf": null
+ },
+ {
+  "id": "competencia",
+  "nome": "Só a União cria crimes",
+  "artigo": "CF, art. 22, I",
+  "principio": "Compete privativamente à União legislar sobre direito penal.",
+  "icone": "🗺️",
+  "gravidade": "grave",
+  "viola": [],
+  "salvo": [],
+  "explicacao": "Norma estadual, distrital ou municipal não pode criar crime nem fixar pena de prisão.",
+  "stf": "ADI 7712"
+ },
+ {
+  "id": "provisoria",
+  "nome": "Medida provisória não trata de direito penal",
+  "artigo": "CF, art. 62, § 1º, I, b",
+  "principio": "É vedada medida provisória sobre direito penal, processual penal e processual civil.",
+  "icone": "📑",
+  "gravidade": "grave",
+  "viola": [],
+  "salvo": [],
+  "explicacao": "O texto se apresenta como medida provisória e trata de crime ou pena.",
+  "stf": null
+ }
+]

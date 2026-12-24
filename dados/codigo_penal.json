@@ -1,0 +1,1327 @@
+{
+ "conferido_em": "2026-12-24",
+ "fonte": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+ "aviso": "Resumos didáticos dos artigos; não são o texto literal da lei.",
+ "artigos": [
+  {
+   "numero": "1",
+   "titulo": "Parte Geral",
+   "assunto": "Anterioridade da lei (legalidade)",
+   "resumo": "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. É o princípio da legalidade e da anterioridade penal.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "2",
+   "titulo": "Parte Geral",
+   "assunto": "Lei penal no tempo",
+   "resumo": "Ninguém é punido por fato que lei posterior deixou de considerar crime. A lei posterior mais favorável ao réu retroage, mesmo após condenação definitiva.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "3",
+   "titulo": "Parte Geral",
+   "assunto": "Lei excepcional ou temporária",
+   "resumo": "A lei excepcional ou temporária continua valendo para os fatos praticados durante a sua vigência, mesmo depois de encerrada.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "4",
+   "titulo": "Parte Geral",
+   "assunto": "Tempo do crime",
+   "resumo": "Considera-se praticado o crime no momento da ação ou omissão, ainda que o resultado ocorra depois.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "5",
+   "titulo": "Parte Geral",
+   "assunto": "Territorialidade",
+   "resumo": "A lei brasileira se aplica ao crime cometido no território nacional, ressalvados tratados e regras de direito internacional.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "13",
+   "titulo": "Parte Geral",
+   "assunto": "Relação de causalidade",
+   "resumo": "O resultado de que depende o crime só é imputável a quem lhe deu causa, por ação ou omissão.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "14",
+   "titulo": "Parte Geral",
+   "assunto": "Crime consumado e tentativa",
+   "resumo": "O crime é consumado quando reúne todos os elementos da definição legal. É tentado quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente. Em regra, a tentativa é punida com a pena do crime consumado, reduzida de um a dois terços.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "15",
+   "titulo": "Parte Geral",
+   "assunto": "Desistência voluntária e arrependimento eficaz",
+   "resumo": "Quem desiste voluntariamente de prosseguir na execução, ou impede que o resultado aconteça, só responde pelos atos já praticados.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "16",
+   "titulo": "Parte Geral",
+   "assunto": "Arrependimento posterior",
+   "resumo": "Nos crimes sem violência ou grave ameaça, reparar o dano ou devolver a coisa por vontade própria até o recebimento da denúncia ou queixa reduz a pena de um a dois terços.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "17",
+   "titulo": "Parte Geral",
+   "assunto": "Crime impossível",
+   "resumo": "Não se pune a tentativa quando é impossível consumar o crime, por ineficácia absoluta do meio ou absoluta impropriedade do objeto.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "18",
+   "titulo": "Parte Geral",
+   "assunto": "Crime doloso e culposo",
+   "resumo": "O crime é doloso quando o agente quis o resultado ou assumiu o risco de produzi-lo; é culposo quando agiu com imprudência, negligência ou imperícia. A punição por culpa depende de previsão legal expressa.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "19",
+   "titulo": "Parte Geral",
+   "assunto": "Agravação pelo resultado",
+   "resumo": "Pelo resultado que agrava especialmente a pena só responde quem o causou ao menos culposamente.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "20",
+   "titulo": "Parte Geral",
+   "assunto": "Erro sobre elementos do tipo",
+   "resumo": "O erro sobre elemento constitutivo do tipo legal exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "21",
+   "titulo": "Parte Geral",
+   "assunto": "Erro sobre a ilicitude do fato",
+   "resumo": "O desconhecimento da lei é inescusável. O erro inevitável sobre a ilicitude isenta de pena; o evitável pode diminuí-la.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "22",
+   "titulo": "Parte Geral",
+   "assunto": "Coação irresistível e obediência hierárquica",
+   "resumo": "Se o fato é cometido sob coação irresistível ou em obediência a ordem não manifestamente ilegal de superior hierárquico, só é punível o autor da coação ou da ordem.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "23",
+   "titulo": "Parte Geral",
+   "assunto": "Exclusão de ilicitude",
+   "resumo": "Não há crime quando o fato é praticado em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito. O excesso é punível.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "24",
+   "titulo": "Parte Geral",
+   "assunto": "Estado de necessidade",
+   "resumo": "Age em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade nem podia evitar de outro modo, direito próprio ou alheio cujo sacrifício não era razoável exigir.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "25",
+   "titulo": "Parte Geral",
+   "assunto": "Legítima defesa",
+   "resumo": "Age em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outra pessoa. O STF excluiu a chamada legítima defesa da honra (ADPF 779).",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "26",
+   "titulo": "Parte Geral",
+   "assunto": "Inimputáveis",
+   "resumo": "É isento de pena quem, por doença mental ou desenvolvimento mental incompleto ou retardado, era inteiramente incapaz de entender o caráter ilícito do fato ou de se determinar conforme esse entendimento.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "27",
+   "titulo": "Parte Geral",
+   "assunto": "Menores de dezoito anos (maioridade penal)",
+   "resumo": "Os menores de 18 anos são penalmente inimputáveis e ficam sujeitos à legislação especial (Estatuto da Criança e do Adolescente).",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "28",
+   "titulo": "Parte Geral",
+   "assunto": "Emoção, paixão e embriaguez",
+   "resumo": "Emoção, paixão e embriaguez voluntária ou culposa não excluem a imputabilidade penal.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "29",
+   "titulo": "Parte Geral",
+   "assunto": "Concurso de pessoas",
+   "resumo": "Quem, de qualquer modo, concorre para o crime incide nas penas a ele cominadas, na medida de sua culpabilidade. Trata de coautor, partícipe e cúmplice.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "32",
+   "titulo": "Parte Geral",
+   "assunto": "Espécies de pena",
+   "resumo": "As penas são privativas de liberdade, restritivas de direitos e de multa.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "33",
+   "titulo": "Parte Geral",
+   "assunto": "Reclusão, detenção e regimes de cumprimento",
+   "resumo": "A reclusão é cumprida em regime fechado, semiaberto ou aberto; a detenção, em regime semiaberto ou aberto, salvo necessidade de transferência ao fechado. A execução é progressiva, conforme o mérito do condenado.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "43",
+   "titulo": "Parte Geral",
+   "assunto": "Penas restritivas de direitos (penas alternativas)",
+   "resumo": "São penas restritivas de direitos a prestação pecuniária, a perda de bens e valores, a limitação de fim de semana, a prestação de serviço à comunidade e a interdição temporária de direitos.",
+   "pena": "",
+   "lei": "Lei 9.714/1998"
+  },
+  {
+   "numero": "44",
+   "titulo": "Parte Geral",
+   "assunto": "Substituição da pena de prisão",
+   "resumo": "As penas restritivas de direitos substituem a privativa de liberdade nas hipóteses e nos requisitos previstos nos incisos do artigo.",
+   "pena": "",
+   "lei": "Lei 9.714/1998"
+  },
+  {
+   "numero": "49",
+   "titulo": "Parte Geral",
+   "assunto": "Multa penal (dias-multa)",
+   "resumo": "A pena de multa é paga ao fundo penitenciário e calculada em dias-multa, no mínimo de 10 e no máximo de 360.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "59",
+   "titulo": "Parte Geral",
+   "assunto": "Fixação da pena (dosimetria)",
+   "resumo": "O juiz fixa a pena conforme culpabilidade, antecedentes, conduta social, personalidade, motivos, circunstâncias e consequências do crime e comportamento da vítima.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "61",
+   "titulo": "Parte Geral",
+   "assunto": "Circunstâncias agravantes",
+   "resumo": "Lista as circunstâncias que sempre agravam a pena quando não constituem ou qualificam o crime, como reincidência e motivo fútil ou torpe.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "63",
+   "titulo": "Parte Geral",
+   "assunto": "Reincidência",
+   "resumo": "Há reincidência quando o agente comete novo crime depois de condenação anterior transitada em julgado.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "65",
+   "titulo": "Parte Geral",
+   "assunto": "Circunstâncias atenuantes (confissão)",
+   "resumo": "Lista as circunstâncias que sempre atenuam a pena, como a confissão espontânea e a pouca idade do agente. A Lei 15.160/2025 mudou a regra da idade nos crimes de violência sexual contra a mulher.",
+   "pena": "",
+   "lei": "Lei 7.209/1984; Lei 15.160/2025"
+  },
+  {
+   "numero": "69",
+   "titulo": "Parte Geral",
+   "assunto": "Concurso material",
+   "resumo": "Quando o agente pratica dois ou mais crimes por mais de uma ação ou omissão, as penas privativas de liberdade são somadas.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "70",
+   "titulo": "Parte Geral",
+   "assunto": "Concurso formal",
+   "resumo": "Quando uma só ação ou omissão causa dois ou mais crimes, aplica-se a pena mais grave, aumentada de um sexto até metade.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "71",
+   "titulo": "Parte Geral",
+   "assunto": "Crime continuado",
+   "resumo": "Crimes da mesma espécie, praticados em condições semelhantes de tempo, lugar e execução, são tratados como continuação do primeiro: aplica-se a pena de um deles, aumentada de um sexto a dois terços.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "75",
+   "titulo": "Parte Geral",
+   "assunto": "Limite de cumprimento de pena",
+   "resumo": "O tempo de cumprimento das penas privativas de liberdade não pode ser superior a 40 anos. É o tempo máximo de prisão no Brasil.",
+   "pena": "",
+   "lei": "Lei 13.964/2019"
+  },
+  {
+   "numero": "77",
+   "titulo": "Parte Geral",
+   "assunto": "Suspensão condicional da pena (sursis)",
+   "resumo": "A execução da pena privativa de liberdade não superior a dois anos pode ser suspensa, cumpridos os requisitos do artigo.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "83",
+   "titulo": "Parte Geral",
+   "assunto": "Livramento condicional",
+   "resumo": "O juiz pode conceder livramento condicional ao condenado a pena igual ou superior a dois anos, cumpridos os requisitos do artigo.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "91",
+   "titulo": "Parte Geral",
+   "assunto": "Efeitos da condenação",
+   "resumo": "A condenação torna certa a obrigação de indenizar o dano causado pelo crime e gera a perda, em favor da União, dos instrumentos e do proveito do crime.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "96",
+   "titulo": "Parte Geral",
+   "assunto": "Medidas de segurança",
+   "resumo": "As medidas de segurança são a internação em hospital de custódia e tratamento psiquiátrico e o tratamento ambulatorial.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "97",
+   "titulo": "Parte Geral",
+   "assunto": "Medida de segurança para inimputável",
+   "resumo": "Se o agente for inimputável, o juiz determina a internação; se o fato for punível com detenção, pode aplicar tratamento ambulatorial.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "100",
+   "titulo": "Parte Geral",
+   "assunto": "Ação penal pública e privada",
+   "resumo": "A ação penal é pública, salvo quando a lei expressamente a declara privativa do ofendido.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "103",
+   "titulo": "Parte Geral",
+   "assunto": "Decadência do direito de queixa ou representação",
+   "resumo": "Em regra, o ofendido perde o direito de queixa ou de representação se não o exercer em 6 meses, contados de quando soube quem é o autor. O parágrafo único prevê 12 meses em casos de violência doméstica contra a mulher.",
+   "pena": "",
+   "lei": "Lei 7.209/1984; Lei 15.438/2026"
+  },
+  {
+   "numero": "107",
+   "titulo": "Parte Geral",
+   "assunto": "Extinção da punibilidade",
+   "resumo": "Extingue-se a punibilidade pela morte do agente, por anistia, graça ou indulto, pela lei que deixa de considerar o fato crime, por prescrição, decadência ou perempção, por renúncia ou perdão aceito, por retratação e por perdão judicial, nos casos previstos.",
+   "pena": "",
+   "lei": "Lei 7.209/1984"
+  },
+  {
+   "numero": "109",
+   "titulo": "Parte Geral",
+   "assunto": "Prescrição antes da sentença final",
+   "resumo": "A prescrição é calculada pelo máximo da pena: 20 anos (máximo acima de 12); 16 anos (acima de 8 até 12); 12 anos (acima de 4 até 8); 8 anos (acima de 2 até 4); 4 anos (de 1 até 2); 3 anos (abaixo de 1).",
+   "pena": "",
+   "lei": "Lei 12.234/2010"
+  },
+  {
+   "numero": "110",
+   "titulo": "Parte Geral",
+   "assunto": "Prescrição depois da condenação",
+   "resumo": "Depois da condenação definitiva, a prescrição é regulada pela pena aplicada, nos prazos do art. 109, aumentados de um terço se o condenado é reincidente.",
+   "pena": "",
+   "lei": "Lei 12.234/2010"
+  },
+  {
+   "numero": "115",
+   "titulo": "Parte Geral",
+   "assunto": "Redução dos prazos de prescrição",
+   "resumo": "Os prazos de prescrição caem pela metade se o criminoso tinha menos de 21 anos no tempo do crime ou mais de 70 na data da sentença, salvo crime com violência sexual contra a mulher.",
+   "pena": "",
+   "lei": "Lei 15.160/2025"
+  },
+  {
+   "numero": "117",
+   "titulo": "Parte Geral",
+   "assunto": "Causas que interrompem a prescrição",
+   "resumo": "Interrompem a prescrição o recebimento da denúncia ou queixa, a pronúncia e sua confirmação, a sentença ou acórdão condenatório recorrível, o início ou a continuação do cumprimento da pena e a reincidência.",
+   "pena": "",
+   "lei": "Lei 11.596/2007"
+  },
+  {
+   "numero": "121",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Homicídio",
+   "resumo": "Matar alguém. O § 1º reduz a pena por relevante valor social ou moral ou violenta emoção logo após injusta provocação. O § 2º traz o homicídio qualificado: paga ou motivo torpe, motivo fútil, meio cruel, traição ou emboscada, para assegurar outro crime, contra agentes de segurança e da Justiça, com arma de uso restrito, contra menor de 14 anos ou em instituição de ensino. O § 3º trata do homicídio culposo, sem intenção de matar.",
+   "pena": "Simples: reclusão de 6 a 20 anos. Qualificado: reclusão de 12 a 30 anos. Culposo: detenção de 1 a 3 anos. Por integrante de organização criminosa ultraviolenta: reclusão de 20 a 40 anos.",
+   "lei": "Lei 13.964/2019; Lei 15.134/2025; Lei 15.159/2025; Lei 15.358/2026"
+  },
+  {
+   "numero": "121-A",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Feminicídio",
+   "resumo": "Matar mulher por razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher. É crime autônomo desde 2024.",
+   "pena": "Reclusão de 20 a 40 anos.",
+   "lei": "Lei 14.994/2024"
+  },
+  {
+   "numero": "121-B",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Vicaricídio",
+   "resumo": "Matar descendente, ascendente, dependente, enteado ou pessoa sob a guarda da mulher para causar-lhe sofrimento, punição ou controle, no contexto de violência doméstica.",
+   "pena": "Reclusão de 20 a 40 anos.",
+   "lei": "Lei 15.384/2026"
+  },
+  {
+   "numero": "122",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Induzimento, instigação ou auxílio a suicídio ou a automutilação",
+   "resumo": "Induzir ou instigar alguém a suicidar-se ou a praticar automutilação, ou prestar-lhe auxílio material para isso.",
+   "pena": "Reclusão de 6 meses a 2 anos na forma básica.",
+   "lei": "Lei 13.968/2019"
+  },
+  {
+   "numero": "123",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Infanticídio",
+   "resumo": "Matar a mãe, sob a influência do estado puerperal, o próprio filho, durante o parto ou logo após.",
+   "pena": "Detenção de 2 a 6 anos.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "124",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Aborto provocado pela gestante ou com seu consentimento",
+   "resumo": "Provocar aborto em si mesma ou consentir que outra pessoa o provoque. Ver as hipóteses não puníveis no art. 128 e a decisão do STF sobre anencefalia (ADPF 54).",
+   "pena": "Detenção de 1 a 3 anos.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "125",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Aborto provocado sem consentimento da gestante",
+   "resumo": "Provocar aborto sem o consentimento da gestante.",
+   "pena": "Reclusão de 3 a 10 anos.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "126",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Aborto provocado por terceiro com consentimento",
+   "resumo": "Provocar aborto com o consentimento da gestante. Ver as hipóteses não puníveis no art. 128.",
+   "pena": "Reclusão de 1 a 4 anos.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "128",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Aborto não punível (aborto legal)",
+   "resumo": "Não se pune o aborto praticado por médico se não há outro meio de salvar a vida da gestante, ou se a gravidez resulta de estupro e há consentimento da gestante ou, quando incapaz, de seu representante legal.",
+   "pena": "",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "129",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Lesão corporal",
+   "resumo": "Ofender a integridade corporal ou a saúde de outra pessoa. Abrange agressão, lesão grave, gravíssima, seguida de morte, culposa, violência doméstica (§ 9º) e lesão contra a mulher por razões do sexo feminino (§ 13).",
+   "pena": "Leve: detenção de 3 meses a 1 ano. Grave: reclusão de 1 a 5 anos. Gravíssima: reclusão de 2 a 8 anos. Seguida de morte: reclusão de 4 a 12 anos. Violência doméstica (§ 9º) e contra a mulher (§ 13): reclusão de 2 a 5 anos.",
+   "lei": "Lei 14.994/2024; Lei 15.455/2026"
+  },
+  {
+   "numero": "130",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Perigo de contágio venéreo",
+   "resumo": "Expor alguém, por relações sexuais ou ato libidinoso, a contágio de moléstia venérea de que sabe ou deve saber que está contaminado.",
+   "pena": "Detenção de 3 meses a 1 ano, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "132",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Perigo para a vida ou saúde de outrem",
+   "resumo": "Expor a vida ou a saúde de outra pessoa a perigo direto e iminente.",
+   "pena": "Detenção de 3 meses a 1 ano, se o fato não constitui crime mais grave.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "133",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Abandono de incapaz",
+   "resumo": "Abandonar pessoa que está sob seu cuidado, guarda, vigilância ou autoridade e que é incapaz de se defender dos riscos do abandono.",
+   "pena": "Reclusão de 2 a 5 anos. Com lesão grave: 3 a 7 anos. Com morte: 8 a 14 anos.",
+   "lei": "Lei 15.163/2025"
+  },
+  {
+   "numero": "135",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Omissão de socorro",
+   "resumo": "Deixar de prestar assistência, quando possível sem risco pessoal, a criança abandonada, pessoa ferida ou em grave e iminente perigo, ou não pedir socorro à autoridade.",
+   "pena": "Detenção de 1 a 6 meses, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "136",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Maus-tratos",
+   "resumo": "Expor a perigo a vida ou a saúde de pessoa sob sua autoridade, guarda ou vigilância, privando-a de alimentação ou cuidados, impondo trabalho excessivo ou abusando de meios de correção.",
+   "pena": "Reclusão de 2 a 5 anos. Com lesão grave: 3 a 7 anos. Com morte: 8 a 14 anos.",
+   "lei": "Lei 15.163/2025"
+  },
+  {
+   "numero": "137",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Rixa",
+   "resumo": "Participar de rixa (briga generalizada), salvo para separar os contendores.",
+   "pena": "Detenção de 15 dias a 2 meses, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "138",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Calúnia",
+   "resumo": "Caluniar alguém, atribuindo-lhe falsamente fato definido como crime. É crime contra a honra.",
+   "pena": "Detenção de 6 meses a 2 anos, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "139",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Difamação",
+   "resumo": "Difamar alguém, atribuindo-lhe fato ofensivo à sua reputação. É crime contra a honra.",
+   "pena": "Detenção de 3 meses a 1 ano, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "140",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Injúria",
+   "resumo": "Injuriar alguém, ofendendo-lhe a dignidade ou o decoro. É crime contra a honra. O § 3º qualifica a injúria ligada a religião ou à condição de pessoa idosa ou com deficiência.",
+   "pena": "Detenção de 1 a 6 meses, ou multa. Forma do § 3º: reclusão de 1 a 3 anos, e multa.",
+   "lei": "Lei 14.532/2023"
+  },
+  {
+   "numero": "141",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Aumento de pena nos crimes contra a honra",
+   "resumo": "Aumenta em um terço, em certos casos, as penas de calúnia, difamação e injúria. A pena dobra quando o crime é contra a mulher por razões do sexo feminino.",
+   "pena": "",
+   "lei": "Lei 14.994/2024"
+  },
+  {
+   "numero": "146",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Constrangimento ilegal",
+   "resumo": "Constranger alguém, com violência, grave ameaça ou redução da capacidade de resistência, a não fazer o que a lei permite ou a fazer o que ela não manda.",
+   "pena": "Detenção de 3 meses a 1 ano, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "146-A",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Intimidação sistemática (bullying e cyberbullying)",
+   "resumo": "Intimidar sistematicamente uma ou mais pessoas por violência física ou psicológica, de modo intencional e repetitivo. O parágrafo único trata do cyberbullying, a forma virtual.",
+   "pena": "Bullying: multa, se não constituir crime mais grave. Cyberbullying: reclusão de 2 a 4 anos, e multa.",
+   "lei": "Lei 14.811/2024"
+  },
+  {
+   "numero": "147",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Ameaça",
+   "resumo": "Ameaçar alguém, por palavra, escrito, gesto ou outro meio simbólico, de causar-lhe mal injusto e grave.",
+   "pena": "Detenção de 1 a 6 meses, ou multa.",
+   "lei": "Lei 14.994/2024"
+  },
+  {
+   "numero": "147-A",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Perseguição (stalking)",
+   "resumo": "Perseguir alguém reiteradamente, por qualquer meio, ameaçando sua integridade, restringindo sua locomoção ou invadindo sua liberdade ou privacidade.",
+   "pena": "Reclusão de 6 meses a 2 anos, e multa.",
+   "lei": "Lei 14.132/2021"
+  },
+  {
+   "numero": "147-B",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Violência psicológica contra a mulher",
+   "resumo": "Causar dano emocional à mulher que prejudique seu pleno desenvolvimento ou vise controlar suas ações, crenças e decisões, por ameaça, humilhação, manipulação, isolamento ou chantagem. A pena aumenta de metade com uso de inteligência artificial.",
+   "pena": "Reclusão de 6 meses a 2 anos, e multa, se não constituir crime mais grave.",
+   "lei": "Lei 14.188/2021; Lei 15.123/2025"
+  },
+  {
+   "numero": "148",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Sequestro e cárcere privado",
+   "resumo": "Privar alguém de sua liberdade mediante sequestro ou cárcere privado, sem exigir resgate.",
+   "pena": "Reclusão de 1 a 3 anos. Formas dos §§ 1º e 2º: 2 a 5 anos e 2 a 8 anos. Forma do § 3º: 12 a 20 anos.",
+   "lei": "Lei 15.358/2026"
+  },
+  {
+   "numero": "149",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Redução a condição análoga à de escravo (trabalho escravo)",
+   "resumo": "Reduzir alguém a condição análoga à de escravo, com trabalhos forçados, jornada exaustiva, condições degradantes ou restrição de locomoção por dívida com o empregador.",
+   "pena": "Reclusão de 2 a 8 anos, e multa, além da pena da violência.",
+   "lei": "Lei 10.803/2003"
+  },
+  {
+   "numero": "149-A",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Tráfico de pessoas",
+   "resumo": "Agenciar, aliciar, recrutar, transportar, comprar, alojar ou acolher pessoa, com violência, fraude ou abuso, para remoção de órgãos, trabalho escravo, servidão, adoção ilegal ou exploração sexual.",
+   "pena": "Reclusão de 4 a 8 anos, e multa.",
+   "lei": "Lei 13.344/2016"
+  },
+  {
+   "numero": "150",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Violação de domicílio",
+   "resumo": "Entrar ou permanecer, clandestina ou astuciosamente, ou contra a vontade de quem de direito, em casa alheia ou em suas dependências. Invadir casa.",
+   "pena": "Detenção de 1 a 3 meses, ou multa. Forma do § 1º: detenção de 6 meses a 2 anos.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "151",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Violação de correspondência",
+   "resumo": "Devassar indevidamente o conteúdo de correspondência fechada dirigida a outra pessoa. Abrir carta alheia.",
+   "pena": "Detenção de 1 a 6 meses, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "154-A",
+   "titulo": "Crimes contra a pessoa",
+   "assunto": "Invasão de dispositivo informático",
+   "resumo": "Invadir dispositivo informático alheio, como computador ou celular, para obter, adulterar ou destruir dados sem autorização, ou instalar vulnerabilidades para obter vantagem ilícita. Crime cibernético.",
+   "pena": "Reclusão de 1 a 4 anos, e multa.",
+   "lei": "Lei 14.155/2021"
+  },
+  {
+   "numero": "155",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Furto",
+   "resumo": "Subtrair, para si ou para outra pessoa, coisa alheia móvel, sem violência. Aumento de metade no repouso noturno. O § 2º permite pena menor ao réu primário em coisa de pequeno valor. É qualificado, entre outros casos, com rompimento de obstáculo, fraude, chave falsa, duas ou mais pessoas, fraude eletrônica, veículo levado a outro estado, celular e animais.",
+   "pena": "Simples: reclusão de 1 a 6 anos, e multa. Qualificado (§ 4º): reclusão de 2 a 8 anos, e multa. Celular, computador, animais, armas, explosivos ou fraude eletrônica: reclusão de 4 a 10 anos, e multa.",
+   "lei": "Lei 15.397/2026; Lei 15.358/2026; Lei 15.517/2026"
+  },
+  {
+   "numero": "156",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Furto de coisa comum",
+   "resumo": "O condômino, coerdeiro ou sócio subtrai coisa comum que outra pessoa legitimamente detém. Depende de representação.",
+   "pena": "Detenção de 6 meses a 2 anos, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "157",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Roubo",
+   "resumo": "Subtrair coisa móvel alheia com violência ou grave ameaça à pessoa, ou depois de reduzi-la à impossibilidade de resistência. Assalto. A pena aumenta, entre outros casos, com concurso de pessoas, restrição da liberdade, arma branca, arma de fogo ou celular. O § 3º trata do resultado lesão grave ou morte (latrocínio).",
+   "pena": "Reclusão de 6 a 10 anos, e multa. Com lesão grave: reclusão de 7 a 18 anos, e multa. Com morte (latrocínio): reclusão de 24 a 30 anos, e multa. Morte causada por integrante de organização criminosa ultraviolenta: reclusão de 20 a 40 anos.",
+   "lei": "Lei 15.397/2026; Lei 15.358/2026; Lei 15.517/2026"
+  },
+  {
+   "numero": "158",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Extorsão",
+   "resumo": "Constranger alguém, com violência ou grave ameaça, a fazer, tolerar ou deixar de fazer algo, para obter vantagem econômica indevida. O § 3º trata do sequestro relâmpago.",
+   "pena": "Reclusão de 4 a 10 anos, e multa. Com restrição da liberdade: reclusão de 6 a 12 anos, e multa.",
+   "lei": "Lei 11.923/2009; Lei 15.358/2026"
+  },
+  {
+   "numero": "159",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Extorsão mediante sequestro",
+   "resumo": "Sequestrar pessoa para obter vantagem como condição ou preço do resgate.",
+   "pena": "Reclusão de 8 a 15 anos. Forma do § 1º: 12 a 20 anos. Com lesão grave: 16 a 24 anos. Com morte: 24 a 30 anos.",
+   "lei": "Lei 8.072/1990"
+  },
+  {
+   "numero": "163",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Dano (vandalismo)",
+   "resumo": "Destruir, inutilizar ou deteriorar coisa alheia. É qualificado com violência ou ameaça, substância inflamável, contra o patrimônio público, ou por motivo egoístico ou com prejuízo considerável.",
+   "pena": "Detenção de 1 a 6 meses, ou multa. Qualificado: detenção de 6 meses a 3 anos, e multa.",
+   "lei": "Lei 13.531/2017"
+  },
+  {
+   "numero": "168",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Apropriação indébita",
+   "resumo": "Apropriar-se de coisa alheia móvel de que tem a posse ou a detenção. A pena aumenta de um terço quando a coisa foi recebida em razão de ofício, emprego ou profissão.",
+   "pena": "Reclusão de 1 a 4 anos, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "168-A",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Apropriação indébita previdenciária",
+   "resumo": "Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e na forma legal ou convencional.",
+   "pena": "Reclusão de 2 a 5 anos, e multa.",
+   "lei": "Lei 9.983/2000; Lei Complementar 225/2026"
+  },
+  {
+   "numero": "169",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Apropriação de coisa achada ou havida por erro",
+   "resumo": "Apropriar-se de coisa alheia vinda ao seu poder por erro, caso fortuito ou força da natureza, inclusive coisa perdida que foi achada.",
+   "pena": "Detenção de 1 mês a 1 ano, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "171",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Estelionato (golpe)",
+   "resumo": "Obter vantagem ilícita em prejuízo alheio, induzindo ou mantendo alguém em erro por artifício, ardil ou outro meio fraudulento. Inclui venda de coisa alheia, fraude de seguro, cheque sem fundos, cessão de conta bancária (conta laranja) e a fraude eletrônica do § 2º-A. A exigência de representação do § 5º foi revogada em 2026.",
+   "pena": "Reclusão de 1 a 5 anos, e multa. Fraude eletrônica: reclusão de 4 a 8 anos, e multa.",
+   "lei": "Lei 14.155/2021; Lei 15.397/2026"
+  },
+  {
+   "numero": "171-A",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Fraude com ativos virtuais ou valores mobiliários (criptomoedas)",
+   "resumo": "Organizar, gerir, ofertar ou intermediar operações com ativos virtuais, como criptomoedas, ou ativos financeiros para obter vantagem ilícita por meio fraudulento. Alcança pirâmides com bitcoin.",
+   "pena": "Reclusão de 4 a 8 anos, e multa.",
+   "lei": "Lei 14.478/2022"
+  },
+  {
+   "numero": "180",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Receptação",
+   "resumo": "Adquirir, receber, transportar, conduzir ou ocultar coisa que sabe ser produto de crime, ou influir para que terceiro de boa-fé o faça. Comprar produto roubado. O § 1º trata da atividade comercial ou industrial; o § 3º, da forma culposa.",
+   "pena": "Reclusão de 2 a 6 anos, e multa. Em atividade comercial: reclusão de 3 a 8 anos, e multa. Culposa: detenção de 1 mês a 1 ano, ou multa.",
+   "lei": "Lei 15.397/2026; Lei 15.358/2026"
+  },
+  {
+   "numero": "180-A",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Receptação de animal",
+   "resumo": "Adquirir, receber, transportar, ocultar ou vender, para produção ou comércio, animal de produção ou doméstico que deve saber ser produto de crime.",
+   "pena": "Reclusão de 3 a 8 anos, e multa.",
+   "lei": "Lei 15.397/2026"
+  },
+  {
+   "numero": "181",
+   "titulo": "Crimes contra o patrimônio",
+   "assunto": "Isenção de pena entre familiares",
+   "resumo": "É isento de pena quem comete crime contra o patrimônio em prejuízo do cônjuge, na constância da sociedade conjugal, ou de ascendente ou descendente. O art. 183 prevê exceções.",
+   "pena": "",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "184",
+   "titulo": "Crimes contra a propriedade imaterial",
+   "assunto": "Violação de direito autoral (pirataria)",
+   "resumo": "Violar direitos de autor e os que lhe são conexos.",
+   "pena": "Detenção de 3 meses a 1 ano, ou multa, na forma básica.",
+   "lei": "Lei 10.695/2003"
+  },
+  {
+   "numero": "208",
+   "titulo": "Crimes contra o sentimento religioso",
+   "assunto": "Ultraje a culto religioso",
+   "resumo": "Escarnecer publicamente de alguém por motivo de crença ou função religiosa, impedir ou perturbar cerimônia ou culto, ou vilipendiar publicamente ato ou objeto de culto.",
+   "pena": "Detenção de 1 mês a 1 ano, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "213",
+   "titulo": "Crimes contra a dignidade sexual",
+   "assunto": "Estupro",
+   "resumo": "Constranger alguém, com violência ou grave ameaça, a ter conjunção carnal ou a praticar ou permitir que com ele se pratique outro ato libidinoso.",
+   "pena": "Reclusão de 6 a 10 anos. Com lesão grave ou vítima entre 14 e 18 anos: 8 a 12 anos. Com morte: 12 a 30 anos.",
+   "lei": "Lei 12.015/2009"
+  },
+  {
+   "numero": "215",
+   "titulo": "Crimes contra a dignidade sexual",
+   "assunto": "Violação sexual mediante fraude",
+   "resumo": "Ter conjunção carnal ou praticar ato libidinoso com alguém mediante fraude ou meio que dificulte a livre manifestação de vontade da vítima.",
+   "pena": "Reclusão de 2 a 6 anos.",
+   "lei": "Lei 12.015/2009"
+  },
+  {
+   "numero": "215-A",
+   "titulo": "Crimes contra a dignidade sexual",
+   "assunto": "Importunação sexual",
+   "resumo": "Praticar contra alguém, sem a sua anuência, ato libidinoso para satisfazer a própria lascívia ou a de terceiro. Exemplo comum: assédio físico no transporte público.",
+   "pena": "Reclusão de 1 a 5 anos, se o ato não constitui crime mais grave.",
+   "lei": "Lei 13.718/2018"
+  },
+  {
+   "numero": "216-A",
+   "titulo": "Crimes contra a dignidade sexual",
+   "assunto": "Assédio sexual",
+   "resumo": "Constranger alguém para obter vantagem ou favorecimento sexual, prevalecendo-se da condição de superior hierárquico ou de ascendência ligada a emprego, cargo ou função. Assédio no trabalho.",
+   "pena": "Detenção de 1 a 2 anos.",
+   "lei": "Lei 10.224/2001"
+  },
+  {
+   "numero": "216-B",
+   "titulo": "Crimes contra a dignidade sexual",
+   "assunto": "Registro não autorizado da intimidade sexual",
+   "resumo": "Produzir, fotografar, filmar ou registrar cena de nudez ou ato sexual de caráter íntimo e privado sem autorização dos participantes.",
+   "pena": "Detenção de 6 meses a 1 ano, e multa.",
+   "lei": "Lei 13.772/2018"
+  },
+  {
+   "numero": "217-A",
+   "titulo": "Crimes contra a dignidade sexual",
+   "assunto": "Estupro de vulnerável",
+   "resumo": "Ter conjunção carnal ou praticar outro ato libidinoso com menor de 14 anos ou com quem não tem discernimento ou capacidade de resistência. A vulnerabilidade é absoluta e o consentimento é irrelevante.",
+   "pena": "Reclusão de 10 a 18 anos, e multa. Com lesão grave: 12 a 24 anos. Com morte: 20 a 40 anos.",
+   "lei": "Lei 15.280/2025; Lei 15.353/2026"
+  },
+  {
+   "numero": "218-C",
+   "titulo": "Crimes contra a dignidade sexual",
+   "assunto": "Divulgação de cena de sexo ou nudez sem consentimento",
+   "resumo": "Oferecer, trocar, transmitir, publicar ou divulgar cena de estupro ou, sem consentimento da vítima, cena de sexo, nudez ou pornografia. Abrange vazar fotos íntimas (nudes) e a chamada vingança pornográfica.",
+   "pena": "Reclusão de 4 a 10 anos, e multa, se não constituir crime mais grave.",
+   "lei": "Lei 13.718/2018; Lei 15.280/2025"
+  },
+  {
+   "numero": "225",
+   "titulo": "Crimes contra a dignidade sexual",
+   "assunto": "Ação penal nos crimes sexuais",
+   "resumo": "Os crimes contra a liberdade sexual e os crimes sexuais contra vulnerável são de ação penal pública incondicionada.",
+   "pena": "",
+   "lei": "Lei 13.718/2018"
+  },
+  {
+   "numero": "228",
+   "titulo": "Crimes contra a dignidade sexual",
+   "assunto": "Favorecimento da prostituição",
+   "resumo": "Induzir ou atrair alguém à prostituição ou outra forma de exploração sexual, facilitá-la, impedir ou dificultar que alguém a abandone.",
+   "pena": "Reclusão de 2 a 5 anos, e multa.",
+   "lei": "Lei 12.015/2009"
+  },
+  {
+   "numero": "233",
+   "titulo": "Crimes contra a dignidade sexual",
+   "assunto": "Ato obsceno",
+   "resumo": "Praticar ato obsceno em lugar público, ou aberto ou exposto ao público.",
+   "pena": "Detenção de 3 meses a 1 ano, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "235",
+   "titulo": "Crimes contra a família",
+   "assunto": "Bigamia",
+   "resumo": "Contrair novo casamento sendo casado.",
+   "pena": "Reclusão de 2 a 6 anos.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "244",
+   "titulo": "Crimes contra a família",
+   "assunto": "Abandono material (pensão alimentícia)",
+   "resumo": "Deixar, sem justa causa, de prover a subsistência do cônjuge, de filho menor de 18 anos ou incapaz, ou de ascendente inválido ou idoso, ou faltar ao pagamento de pensão alimentícia judicialmente fixada.",
+   "pena": "Detenção de 1 a 4 anos, e multa.",
+   "lei": "Lei 10.741/2003"
+  },
+  {
+   "numero": "246",
+   "titulo": "Crimes contra a família",
+   "assunto": "Abandono intelectual",
+   "resumo": "Deixar, sem justa causa, de prover à instrução primária de filho em idade escolar.",
+   "pena": "Detenção de 15 dias a 1 mês, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "250",
+   "titulo": "Crimes contra a incolumidade pública",
+   "assunto": "Incêndio",
+   "resumo": "Causar incêndio, expondo a perigo a vida, a integridade física ou o patrimônio de outras pessoas.",
+   "pena": "Reclusão de 3 a 6 anos, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "251",
+   "titulo": "Crimes contra a incolumidade pública",
+   "assunto": "Explosão",
+   "resumo": "Expor a perigo a vida, a integridade física ou o patrimônio de outras pessoas mediante explosão ou arremesso ou colocação de engenho de dinamite ou de efeitos análogos.",
+   "pena": "Reclusão de 3 a 6 anos, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "267",
+   "titulo": "Crimes contra a incolumidade pública",
+   "assunto": "Epidemia",
+   "resumo": "Causar epidemia mediante a propagação de germes patogênicos.",
+   "pena": "Reclusão de 10 a 15 anos.",
+   "lei": "Lei 8.072/1990"
+  },
+  {
+   "numero": "268",
+   "titulo": "Crimes contra a incolumidade pública",
+   "assunto": "Infração de medida sanitária preventiva",
+   "resumo": "Infringir determinação do poder público destinada a impedir a introdução ou propagação de doença contagiosa.",
+   "pena": "Detenção de 1 mês a 1 ano, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "273",
+   "titulo": "Crimes contra a incolumidade pública",
+   "assunto": "Falsificação de remédios e produtos medicinais",
+   "resumo": "Falsificar, corromper, adulterar ou alterar produto destinado a fins terapêuticos ou medicinais. O STF afastou a pena de 10 a 15 anos na hipótese de medicamento sem registro sanitário (Tema 1003): aplica-se a redação original, de 1 a 3 anos.",
+   "pena": "Reclusão de 10 a 15 anos, e multa (ver a restrição do STF no Tema 1003).",
+   "lei": "Lei 9.677/1998"
+  },
+  {
+   "numero": "282",
+   "titulo": "Crimes contra a incolumidade pública",
+   "assunto": "Exercício ilegal da medicina, veterinária, odontologia ou farmácia",
+   "resumo": "Exercer, ainda que gratuitamente, a profissão de médico, médico-veterinário, dentista ou farmacêutico sem autorização legal ou excedendo-lhe os limites. Falso médico.",
+   "pena": "Detenção de 6 meses a 2 anos. Com fim de lucro, também multa.",
+   "lei": "Lei 15.425/2026"
+  },
+  {
+   "numero": "283",
+   "titulo": "Crimes contra a incolumidade pública",
+   "assunto": "Charlatanismo",
+   "resumo": "Inculcar ou anunciar cura por meio secreto ou infalível.",
+   "pena": "Detenção de 3 meses a 1 ano, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "284",
+   "titulo": "Crimes contra a incolumidade pública",
+   "assunto": "Curandeirismo",
+   "resumo": "Exercer o curandeirismo, prescrevendo ou aplicando habitualmente qualquer substância, usando gestos ou palavras, ou fazendo diagnósticos.",
+   "pena": "Detenção de 6 meses a 2 anos.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "286",
+   "titulo": "Crimes contra a paz pública",
+   "assunto": "Incitação ao crime",
+   "resumo": "Incitar, publicamente, a prática de crime.",
+   "pena": "Detenção de 3 a 6 meses, ou multa.",
+   "lei": "Lei 14.197/2021"
+  },
+  {
+   "numero": "287",
+   "titulo": "Crimes contra a paz pública",
+   "assunto": "Apologia de crime ou criminoso",
+   "resumo": "Fazer, publicamente, apologia de fato criminoso ou de autor de crime. O STF excluiu interpretação que puna a defesa da legalização das drogas em eventos públicos (ADPF 187).",
+   "pena": "Detenção de 3 a 6 meses, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "288",
+   "titulo": "Crimes contra a paz pública",
+   "assunto": "Associação criminosa (quadrilha)",
+   "resumo": "Associarem-se três ou mais pessoas para o fim específico de cometer crimes. A pena aumenta se a associação é armada ou envolve criança ou adolescente.",
+   "pena": "Reclusão de 1 a 3 anos.",
+   "lei": "Lei 12.850/2013; Lei 15.245/2025"
+  },
+  {
+   "numero": "288-A",
+   "titulo": "Crimes contra a paz pública",
+   "assunto": "Constituição de milícia privada",
+   "resumo": "Constituir, organizar, integrar, manter ou custear organização paramilitar, milícia particular, grupo ou esquadrão para praticar crimes do Código Penal.",
+   "pena": "Reclusão de 4 a 8 anos.",
+   "lei": "Lei 12.720/2012"
+  },
+  {
+   "numero": "289",
+   "titulo": "Crimes contra a fé pública",
+   "assunto": "Moeda falsa",
+   "resumo": "Falsificar, fabricando ou alterando, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro. Dinheiro falso.",
+   "pena": "Reclusão de 3 a 12 anos, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "296",
+   "titulo": "Crimes contra a fé pública",
+   "assunto": "Falsificação de selo ou sinal público",
+   "resumo": "Falsificar, fabricando ou alterando, selo público ou sinal atribuído por lei a entidade pública ou autoridade.",
+   "pena": "Reclusão de 2 a 6 anos, e multa.",
+   "lei": "Lei 9.983/2000"
+  },
+  {
+   "numero": "297",
+   "titulo": "Crimes contra a fé pública",
+   "assunto": "Falsificação de documento público",
+   "resumo": "Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro. Exemplos: identidade, CNH e diploma falsos emitidos como documento público.",
+   "pena": "Reclusão de 2 a 6 anos, e multa.",
+   "lei": "Lei 9.983/2000"
+  },
+  {
+   "numero": "298",
+   "titulo": "Crimes contra a fé pública",
+   "assunto": "Falsificação de documento particular",
+   "resumo": "Falsificar, no todo ou em parte, documento particular ou alterar documento particular verdadeiro. Equipara-se a ele o cartão de crédito ou débito.",
+   "pena": "Reclusão de 1 a 5 anos, e multa.",
+   "lei": "Lei 12.737/2012"
+  },
+  {
+   "numero": "299",
+   "titulo": "Crimes contra a fé pública",
+   "assunto": "Falsidade ideológica",
+   "resumo": "Omitir declaração que devia constar em documento, ou inserir declaração falsa, para prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante.",
+   "pena": "Documento público: reclusão de 1 a 5 anos, e multa. Documento particular: reclusão de 1 a 3 anos, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "304",
+   "titulo": "Crimes contra a fé pública",
+   "assunto": "Uso de documento falso",
+   "resumo": "Fazer uso de qualquer dos papéis falsificados ou alterados dos arts. 297 a 302.",
+   "pena": "A pena cominada à falsificação ou à alteração.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "307",
+   "titulo": "Crimes contra a fé pública",
+   "assunto": "Falsa identidade",
+   "resumo": "Atribuir-se ou atribuir a terceiro falsa identidade para obter vantagem ou causar dano.",
+   "pena": "Detenção de 3 meses a 1 ano, ou multa, se o fato não constitui crime mais grave.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "311",
+   "titulo": "Crimes contra a fé pública",
+   "assunto": "Adulteração de sinal identificador de veículo (placa clonada)",
+   "resumo": "Adulterar, remarcar ou suprimir número de chassi, placa ou qualquer sinal identificador de veículo.",
+   "pena": "Reclusão de 3 a 6 anos, e multa.",
+   "lei": "Lei 14.562/2023"
+  },
+  {
+   "numero": "311-A",
+   "titulo": "Crimes contra a fé pública",
+   "assunto": "Fraude em certames de interesse público (concurso e vestibular)",
+   "resumo": "Utilizar ou divulgar indevidamente conteúdo sigiloso de concurso público, processo seletivo para ensino superior ou exame previsto em lei. Fraude ou cola em concurso.",
+   "pena": "Reclusão de 1 a 4 anos, e multa.",
+   "lei": "Lei 12.550/2011"
+  },
+  {
+   "numero": "312",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Peculato",
+   "resumo": "O funcionário público apropria-se de dinheiro, valor ou outro bem de que tem a posse em razão do cargo, ou o desvia em proveito próprio ou alheio. Desvio de dinheiro público.",
+   "pena": "Reclusão de 2 a 12 anos, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "313-A",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Inserção de dados falsos em sistema de informações",
+   "resumo": "O funcionário autorizado insere dados falsos, ou altera ou exclui indevidamente dados corretos, nos sistemas da Administração Pública para obter vantagem indevida ou causar dano.",
+   "pena": "Reclusão de 2 a 12 anos, e multa.",
+   "lei": "Lei 9.983/2000"
+  },
+  {
+   "numero": "316",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Concussão",
+   "resumo": "Exigir, para si ou para outra pessoa, vantagem indevida em razão da função pública.",
+   "pena": "Reclusão de 2 a 12 anos, e multa.",
+   "lei": "Lei 13.964/2019"
+  },
+  {
+   "numero": "317",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Corrupção passiva (propina)",
+   "resumo": "O funcionário público solicita ou recebe, em razão da função, vantagem indevida, ou aceita promessa de tal vantagem.",
+   "pena": "Reclusão de 2 a 12 anos, e multa.",
+   "lei": "Lei 10.763/2003"
+  },
+  {
+   "numero": "319",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Prevaricação",
+   "resumo": "O funcionário retarda ou deixa de praticar, indevidamente, ato de ofício, ou o pratica contra a lei, para satisfazer interesse ou sentimento pessoal.",
+   "pena": "Detenção de 3 meses a 1 ano, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "320",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Condescendência criminosa",
+   "resumo": "O funcionário deixa, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou de comunicar o fato à autoridade competente.",
+   "pena": "Detenção de 15 dias a 1 mês, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "321",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Advocacia administrativa",
+   "resumo": "Patrocinar interesse privado perante a administração pública, valendo-se da qualidade de funcionário.",
+   "pena": "Detenção de 1 a 3 meses, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "325",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Violação de sigilo funcional",
+   "resumo": "Revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação.",
+   "pena": "Detenção de 6 meses a 2 anos, ou multa, se o fato não constitui crime mais grave.",
+   "lei": "Lei 9.983/2000"
+  },
+  {
+   "numero": "327",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Conceito de funcionário público",
+   "resumo": "Considera-se funcionário público, para efeitos penais, quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração.",
+   "pena": "",
+   "lei": "Lei 9.983/2000"
+  },
+  {
+   "numero": "328",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Usurpação de função pública",
+   "resumo": "Usurpar o exercício de função pública. Fingir ser policial ou servidor e agir como tal.",
+   "pena": "Detenção de 3 meses a 2 anos, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "329",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Resistência",
+   "resumo": "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente ou a quem lhe presta auxílio.",
+   "pena": "Detenção de 2 meses a 2 anos.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "330",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Desobediência",
+   "resumo": "Desobedecer a ordem legal de funcionário público.",
+   "pena": "Detenção de 15 dias a 6 meses, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "331",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Desacato",
+   "resumo": "Desacatar funcionário público no exercício da função ou em razão dela. O STF decidiu que o crime foi recepcionado pela Constituição de 1988 (ADPF 496).",
+   "pena": "Detenção de 6 meses a 2 anos, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "332",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Tráfico de influência",
+   "resumo": "Solicitar, exigir, cobrar ou obter vantagem a pretexto de influir em ato praticado por funcionário público.",
+   "pena": "Reclusão de 2 a 5 anos, e multa.",
+   "lei": "Lei 9.127/1995"
+  },
+  {
+   "numero": "333",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Corrupção ativa (suborno)",
+   "resumo": "Oferecer ou prometer vantagem indevida a funcionário público para que pratique, omita ou retarde ato de ofício. Subornar.",
+   "pena": "Reclusão de 2 a 12 anos, e multa.",
+   "lei": "Lei 10.763/2003"
+  },
+  {
+   "numero": "334",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Descaminho",
+   "resumo": "Iludir, no todo ou em parte, o pagamento de imposto devido pela entrada, saída ou consumo de mercadoria. A mercadoria é permitida; o que falta é o imposto.",
+   "pena": "Reclusão de 1 a 4 anos.",
+   "lei": "Lei 13.008/2014"
+  },
+  {
+   "numero": "334-A",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Contrabando",
+   "resumo": "Importar ou exportar mercadoria proibida.",
+   "pena": "Reclusão de 2 a 5 anos.",
+   "lei": "Lei 13.008/2014"
+  },
+  {
+   "numero": "337-A",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Sonegação de contribuição previdenciária",
+   "resumo": "Suprimir ou reduzir contribuição social previdenciária por omissão de informações, lançamentos ou receitas.",
+   "pena": "Reclusão de 2 a 5 anos, e multa.",
+   "lei": "Lei 9.983/2000"
+  },
+  {
+   "numero": "337-E",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Contratação direta ilegal",
+   "resumo": "Admitir, possibilitar ou dar causa à contratação direta fora das hipóteses previstas em lei, sem a licitação devida.",
+   "pena": "Reclusão de 4 a 8 anos, e multa.",
+   "lei": "Lei 14.133/2021"
+  },
+  {
+   "numero": "337-F",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Frustração do caráter competitivo de licitação",
+   "resumo": "Frustrar ou fraudar o caráter competitivo do processo licitatório para obter vantagem decorrente da adjudicação. Fraude em licitação.",
+   "pena": "Reclusão de 4 a 8 anos, e multa.",
+   "lei": "Lei 14.133/2021"
+  },
+  {
+   "numero": "339",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Denunciação caluniosa",
+   "resumo": "Dar causa à instauração de inquérito, processo ou investigação contra alguém, atribuindo-lhe infração de que o sabe inocente.",
+   "pena": "Reclusão de 2 a 8 anos, e multa.",
+   "lei": "Lei 14.110/2020"
+  },
+  {
+   "numero": "340",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Comunicação falsa de crime",
+   "resumo": "Provocar a ação de autoridade comunicando crime ou contravenção que sabe não ter ocorrido. Registrar boletim de ocorrência falso.",
+   "pena": "Detenção de 1 a 6 meses, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "341",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Autoacusação falsa",
+   "resumo": "Acusar-se, perante a autoridade, de crime inexistente ou praticado por outra pessoa.",
+   "pena": "Detenção de 3 meses a 2 anos, ou multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "342",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Falso testemunho ou falsa perícia",
+   "resumo": "Fazer afirmação falsa, ou negar ou calar a verdade como testemunha, perito, contador, tradutor ou intérprete. Mentir em juízo como testemunha.",
+   "pena": "Reclusão de 2 a 4 anos, e multa.",
+   "lei": "Lei 10.268/2001; Lei 12.850/2013"
+  },
+  {
+   "numero": "344",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Coação no curso do processo",
+   "resumo": "Usar de violência ou grave ameaça para favorecer interesse próprio ou alheio contra quem atua ou intervém em processo. Ameaçar testemunha.",
+   "pena": "Reclusão de 1 a 4 anos, e multa, além da pena da violência.",
+   "lei": "Lei 14.245/2021"
+  },
+  {
+   "numero": "345",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Exercício arbitrário das próprias razões",
+   "resumo": "Fazer justiça pelas próprias mãos para satisfazer pretensão, embora legítima, salvo quando a lei o permite.",
+   "pena": "Detenção de 15 dias a 1 mês, ou multa, além da pena da violência.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "347",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Fraude processual",
+   "resumo": "Inovar artificiosamente, na pendência de processo, o estado de lugar, coisa ou pessoa, para induzir a erro o juiz ou o perito. Alterar a cena do crime.",
+   "pena": "Detenção de 3 meses a 2 anos, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "348",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Favorecimento pessoal",
+   "resumo": "Auxiliar autor de crime a subtrair-se à ação da autoridade pública. Esconder criminoso.",
+   "pena": "Detenção de 1 a 6 meses, e multa, na forma básica.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "349",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Favorecimento real",
+   "resumo": "Prestar a criminoso, fora dos casos de coautoria ou de receptação, auxílio para tornar seguro o proveito do crime.",
+   "pena": "Detenção de 1 a 6 meses, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "351",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Fuga de pessoa presa",
+   "resumo": "Promover ou facilitar a fuga de pessoa legalmente presa ou submetida a medida de segurança detentiva.",
+   "pena": "Detenção de 6 meses a 2 anos, na forma básica.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "357",
+   "titulo": "Crimes contra a administração pública",
+   "assunto": "Exploração de prestígio",
+   "resumo": "Solicitar ou receber dinheiro a pretexto de influir em juiz, jurado, membro do Ministério Público, funcionário da Justiça, perito ou testemunha.",
+   "pena": "Reclusão de 1 a 5 anos, e multa.",
+   "lei": "Redação original de 1940"
+  },
+  {
+   "numero": "359-I",
+   "titulo": "Crimes contra o Estado Democrático de Direito",
+   "assunto": "Atentado à soberania",
+   "resumo": "Negociar com governo ou grupo estrangeiro para provocar atos típicos de guerra contra o País ou invadi-lo.",
+   "pena": "Reclusão de 3 a 8 anos.",
+   "lei": "Lei 14.197/2021"
+  },
+  {
+   "numero": "359-L",
+   "titulo": "Crimes contra o Estado Democrático de Direito",
+   "assunto": "Abolição violenta do Estado Democrático de Direito",
+   "resumo": "Tentar, com violência ou grave ameaça, abolir o Estado Democrático de Direito, impedindo ou restringindo o exercício dos poderes constitucionais.",
+   "pena": "Reclusão de 4 a 8 anos, além da pena da violência.",
+   "lei": "Lei 14.197/2021"
+  },
+  {
+   "numero": "359-M",
+   "titulo": "Crimes contra o Estado Democrático de Direito",
+   "assunto": "Golpe de Estado",
+   "resumo": "Tentar depor, por meio de violência ou grave ameaça, o governo legitimamente constituído.",
+   "pena": "Reclusão de 4 a 12 anos, além da pena da violência.",
+   "lei": "Lei 14.197/2021"
+  },
+  {
+   "numero": "359-N",
+   "titulo": "Crimes contra o Estado Democrático de Direito",
+   "assunto": "Interrupção do processo eleitoral",
+   "resumo": "Impedir ou perturbar a eleição ou a aferição de seu resultado, violando mecanismos de segurança do sistema eletrônico de votação.",
+   "pena": "Reclusão de 3 a 6 anos, e multa.",
+   "lei": "Lei 14.197/2021"
+  },
+  {
+   "numero": "359-P",
+   "titulo": "Crimes contra o Estado Democrático de Direito",
+   "assunto": "Violência política",
+   "resumo": "Restringir, impedir ou dificultar, com violência física, sexual ou psicológica, o exercício de direitos políticos em razão de sexo, raça, cor, etnia, religião ou procedência nacional.",
+   "pena": "Reclusão de 3 a 6 anos, e multa, além da pena da violência.",
+   "lei": "Lei 14.197/2021"
+  },
+  {
+   "numero": "359-R",
+   "titulo": "Crimes contra o Estado Democrático de Direito",
+   "assunto": "Sabotagem",
+   "resumo": "Destruir ou inutilizar meios de comunicação, estabelecimentos, instalações ou serviços destinados à defesa nacional, com o fim de abolir o Estado Democrático de Direito.",
+   "pena": "Reclusão de 2 a 8 anos.",
+   "lei": "Lei 14.197/2021"
+  }
+ ]
+}
